@@ -1,0 +1,2601 @@
+{
+  "evalId": "eval-f3J-2026-06-16T10:00:05",
+  "results": {
+    "version": 3,
+    "timestamp": "2026-06-16T10:00:05.097Z",
+    "prompts": [
+      {
+        "id": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "raw": "Generate user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nInclude:\n- User Story in plain text: \"As a <user>, I want <goal>, so that <reason>\"\n- Acceptance Criteria as bullet list\n- Do NOT use bold or markdown formatting\n",
+        "label": "User Story Prompt V1",
+        "provider": "Groq Llama 3.3 70B",
+        "metrics": {
+          "score": 1.3333333333333333,
+          "testPassCount": 0,
+          "testFailCount": 2,
+          "testErrorCount": 0,
+          "assertPassCount": 4,
+          "assertFailCount": 2,
+          "totalLatencyMs": 6372,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 922,
+            "total": 922,
+            "numRequests": 2,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      },
+      {
+        "id": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n- Do NOT use bold or markdown formatting\n",
+        "label": "User Story Prompt V2",
+        "provider": "Groq Llama 3.3 70B",
+        "metrics": {
+          "score": 1.3333333333333333,
+          "testPassCount": 0,
+          "testFailCount": 2,
+          "testErrorCount": 0,
+          "assertPassCount": 4,
+          "assertFailCount": 2,
+          "totalLatencyMs": 3215,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 1311,
+            "total": 1311,
+            "numRequests": 2,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      },
+      {
+        "id": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "raw": "Generate user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nInclude:\n- User Story in plain text: \"As a <user>, I want <goal>, so that <reason>\"\n- Acceptance Criteria as bullet list\n- Do NOT use bold or markdown formatting\n",
+        "label": "User Story Prompt V1",
+        "provider": "Groq Llama 3.1 8B Fast",
+        "metrics": {
+          "score": 1.3333333333333333,
+          "testPassCount": 0,
+          "testFailCount": 2,
+          "testErrorCount": 0,
+          "assertPassCount": 4,
+          "assertFailCount": 2,
+          "totalLatencyMs": 2040,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 1203,
+            "total": 1203,
+            "numRequests": 2,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      },
+      {
+        "id": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n- Do NOT use bold or markdown formatting\n",
+        "label": "User Story Prompt V2",
+        "provider": "Groq Llama 3.1 8B Fast",
+        "metrics": {
+          "score": 1.3333333333333333,
+          "testPassCount": 0,
+          "testFailCount": 2,
+          "testErrorCount": 0,
+          "assertPassCount": 4,
+          "assertFailCount": 2,
+          "totalLatencyMs": 2221,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 1539,
+            "total": 1539,
+            "numRequests": 2,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      },
+      {
+        "id": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "raw": "Generate user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nInclude:\n- User Story in plain text: \"As a <user>, I want <goal>, so that <reason>\"\n- Acceptance Criteria as bullet list\n- Do NOT use bold or markdown formatting\n",
+        "label": "User Story Prompt V1",
+        "provider": "Gemini 2.5 Flash",
+        "metrics": {
+          "score": 1,
+          "testPassCount": 0,
+          "testFailCount": 2,
+          "testErrorCount": 0,
+          "assertPassCount": 3,
+          "assertFailCount": 3,
+          "totalLatencyMs": 28,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 2154,
+            "total": 2154,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 1223,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      },
+      {
+        "id": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n- Do NOT use bold or markdown formatting\n",
+        "label": "User Story Prompt V2",
+        "provider": "Gemini 2.5 Flash",
+        "metrics": {
+          "score": 1.3333333333333333,
+          "testPassCount": 0,
+          "testFailCount": 2,
+          "testErrorCount": 0,
+          "assertPassCount": 4,
+          "assertFailCount": 2,
+          "totalLatencyMs": 14,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 5434,
+            "total": 5434,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 3026,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      }
+    ],
+    "results": [
+      {
+        "cost": 0,
+        "error": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+        "gradingResult": {
+          "pass": false,
+          "score": 0.6666666666666666,
+          "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+              "assertion": {
+                "type": "javascript",
+                "value": "file://evaluators/weighted_scorer.py"
+              }
+            }
+          ]
+        },
+        "id": "61705d9b-fbc5-47f2-bc87-5c05377967e8",
+        "latencyMs": 4462,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate user stories from the following PRD.\n\nPRD:\nCustomers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n\nInclude:\n- User Story in plain text: \"As a <user>, I want <goal>, so that <reason>\"\n- Acceptance Criteria as bullet list\n- Do NOT use bold or markdown formatting\n",
+          "label": "User Story Prompt V1",
+          "config": {}
+        },
+        "promptId": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "promptIdx": 0,
+        "provider": {
+          "id": "groq:llama-3.3-70b-versatile",
+          "label": "Groq Llama 3.3 70B"
+        },
+        "response": {
+          "output": "As a customer, I want to be able to enroll in a loyalty program, so that I can start earning points and redeeming rewards.\nAcceptance Criteria:\n* The system allows customers to sign up for the loyalty program\n* Customers receive a unique identifier or account number after enrolling\n* The system stores customer information and loyalty program status\n* Customers can access their loyalty program account information\n\nAs a customer, I want to earn points on my purchases, so that I can accumulate points and redeem them for rewards.\nAcceptance Criteria:\n* The system awards points to customers for each purchase made\n* Points are calculated based on the purchase amount or other predefined criteria\n* The system updates the customer's point balance in real-time\n* Customers can view their current point balance\n\nAs a customer, I want to be able to redeem my points for rewards, so that I can enjoy the benefits of the loyalty program.\nAcceptance Criteria:\n* The system allows customers to browse and select available rewards\n* Customers can redeem their points for rewards when they have sufficient points\n* The system updates the customer's point balance after redeeming points for a reward\n* Customers receive confirmation of their reward redemption\n\nAs a customer, I want to be able to view my loyalty program account information and point balance, so that I can track my progress and plan my redemptions.\nAcceptance Criteria:\n* The system provides customers with access to their loyalty program account information\n* Customers can view their point balance and transaction history\n* The system displays available rewards and point requirements\n* Customers can access their account information through a user-friendly interface",
+          "tokenUsage": {
+            "cached": 437,
+            "total": 437
+          },
+          "cached": true,
+          "latencyMs": 4462,
+          "finishReason": "stop",
+          "guardrails": {
+            "flagged": false
+          },
+          "metadata": {
+            "http": {
+              "status": 200,
+              "statusText": "OK",
+              "headers": {
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                "cf-cache-status": "[REDACTED]",
+                "cf-ray": "[REDACTED]",
+                "connection": "keep-alive",
+                "content-type": "application/json",
+                "date": "Tue, 16 Jun 2026 09:49:36 GMT",
+                "server": "cloudflare",
+                "set-cookie": "[REDACTED]",
+                "strict-transport-security": "max-age=15552000",
+                "transfer-encoding": "chunked",
+                "vary": "Origin",
+                "via": "[REDACTED]",
+                "x-groq-region": "bom",
+                "x-ratelimit-limit-requests": "[REDACTED]",
+                "x-ratelimit-limit-tokens": "[REDACTED]",
+                "x-ratelimit-remaining-requests": "[REDACTED]",
+                "x-ratelimit-remaining-tokens": "[REDACTED]",
+                "x-ratelimit-reset-requests": "[REDACTED]",
+                "x-ratelimit-reset-tokens": "[REDACTED]",
+                "x-request-id": "[REDACTED]"
+              }
+            }
+          }
+        },
+        "score": 0.6666666666666666,
+        "success": false,
+        "testCase": {
+          "description": "Loyalty Program - Weighted Score Eval",
+          "vars": {
+            "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "javascript",
+              "value": "file://evaluators/weighted_scorer.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 437,
+          "total": 437,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+        },
+        "metadata": {
+          "http": {
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+              "cf-cache-status": "[REDACTED]",
+              "cf-ray": "[REDACTED]",
+              "connection": "keep-alive",
+              "content-type": "application/json",
+              "date": "Tue, 16 Jun 2026 09:49:36 GMT",
+              "server": "cloudflare",
+              "set-cookie": "[REDACTED]",
+              "strict-transport-security": "max-age=15552000",
+              "transfer-encoding": "chunked",
+              "vary": "Origin",
+              "via": "[REDACTED]",
+              "x-groq-region": "bom",
+              "x-ratelimit-limit-requests": "[REDACTED]",
+              "x-ratelimit-limit-tokens": "[REDACTED]",
+              "x-ratelimit-remaining-requests": "[REDACTED]",
+              "x-ratelimit-remaining-tokens": "[REDACTED]",
+              "x-ratelimit-reset-requests": "[REDACTED]",
+              "x-ratelimit-reset-tokens": "[REDACTED]",
+              "x-request-id": "[REDACTED]"
+            }
+          },
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "error": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+        "gradingResult": {
+          "pass": false,
+          "score": 0.6666666666666666,
+          "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+              "assertion": {
+                "type": "javascript",
+                "value": "file://evaluators/weighted_scorer.py"
+              }
+            }
+          ]
+        },
+        "id": "d2e259a7-3e76-422e-bb01-72d98b4442fb",
+        "latencyMs": 1764,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\nCustomers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n- Do NOT use bold or markdown formatting\n",
+          "label": "User Story Prompt V2",
+          "config": {}
+        },
+        "promptId": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "promptIdx": 1,
+        "provider": {
+          "id": "groq:llama-3.3-70b-versatile",
+          "label": "Groq Llama 3.3 70B"
+        },
+        "response": {
+          "output": "As a customer, I want to be able to enroll in the loyalty program, so that I can start earning points on my purchases.\nAcceptance Criteria:\n- The system allows customers to enroll in the loyalty program.\n- The system stores customer information and loyalty program enrollment status.\n- The system sends a confirmation notification to the customer after enrollment.\nGiven the customer is not enrolled in the loyalty program, when the customer submits the enrollment form, then the system should create a new loyalty program account for the customer and send a confirmation notification.\n\nAs a customer, I want to earn points on my purchases, so that I can accumulate points to redeem for rewards.\nAcceptance Criteria:\n- The system awards points to customers for each purchase made.\n- The system calculates points based on the purchase amount.\n- The system updates the customer's loyalty program account with the new points balance.\nGiven the customer is enrolled in the loyalty program and makes a purchase, when the purchase is completed, then the system should award points to the customer and update their loyalty program account.\n\nAs a customer, I want to view my current points balance, so that I can track my progress towards redeeming rewards.\nAcceptance Criteria:\n- The system displays the customer's current points balance.\n- The system updates the points balance in real-time.\n- The system allows customers to access their points balance from their loyalty program account.\nGiven the customer is enrolled in the loyalty program, when the customer logs in to their account, then the system should display the customer's current points balance.\n\nAs a customer, I want to redeem my points for rewards, so that I can receive benefits from the loyalty program.\nAcceptance Criteria:\n- The system allows customers to redeem points for rewards.\n- The system checks if the customer has sufficient points to redeem the reward.\n- The system updates the customer's loyalty program account after redemption.\nGiven the customer is enrolled in the loyalty program and has sufficient points, when the customer selects a reward to redeem, then the system should deduct the required points from the customer's account and provide the reward.\n\nAs a customer, I want to view available rewards, so that I can choose which rewards to redeem my points for.\nAcceptance Criteria:\n- The system displays a list of available rewards.\n- The system includes the points required for each reward.\n- The system allows customers to filter rewards by category or points required.\nGiven the customer is enrolled in the loyalty program, when the customer accesses the rewards page, then the system should display a list of available rewards with their corresponding points requirements.",
+          "tokenUsage": {
+            "cached": 638,
+            "total": 638
+          },
+          "cached": true,
+          "latencyMs": 1764,
+          "finishReason": "stop",
+          "guardrails": {
+            "flagged": false
+          },
+          "metadata": {
+            "http": {
+              "status": 200,
+              "statusText": "OK",
+              "headers": {
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                "cf-cache-status": "[REDACTED]",
+                "cf-ray": "[REDACTED]",
+                "connection": "keep-alive",
+                "content-type": "application/json",
+                "date": "Tue, 16 Jun 2026 09:49:38 GMT",
+                "server": "cloudflare",
+                "set-cookie": "[REDACTED]",
+                "strict-transport-security": "max-age=15552000",
+                "transfer-encoding": "chunked",
+                "vary": "Origin",
+                "via": "[REDACTED]",
+                "x-groq-region": "bom",
+                "x-ratelimit-limit-requests": "[REDACTED]",
+                "x-ratelimit-limit-tokens": "[REDACTED]",
+                "x-ratelimit-remaining-requests": "[REDACTED]",
+                "x-ratelimit-remaining-tokens": "[REDACTED]",
+                "x-ratelimit-reset-requests": "[REDACTED]",
+                "x-ratelimit-reset-tokens": "[REDACTED]",
+                "x-request-id": "[REDACTED]"
+              }
+            }
+          }
+        },
+        "score": 0.6666666666666666,
+        "success": false,
+        "testCase": {
+          "description": "Loyalty Program - Weighted Score Eval",
+          "vars": {
+            "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "javascript",
+              "value": "file://evaluators/weighted_scorer.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 638,
+          "total": 638,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+        },
+        "metadata": {
+          "http": {
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+              "cf-cache-status": "[REDACTED]",
+              "cf-ray": "[REDACTED]",
+              "connection": "keep-alive",
+              "content-type": "application/json",
+              "date": "Tue, 16 Jun 2026 09:49:38 GMT",
+              "server": "cloudflare",
+              "set-cookie": "[REDACTED]",
+              "strict-transport-security": "max-age=15552000",
+              "transfer-encoding": "chunked",
+              "vary": "Origin",
+              "via": "[REDACTED]",
+              "x-groq-region": "bom",
+              "x-ratelimit-limit-requests": "[REDACTED]",
+              "x-ratelimit-limit-tokens": "[REDACTED]",
+              "x-ratelimit-remaining-requests": "[REDACTED]",
+              "x-ratelimit-remaining-tokens": "[REDACTED]",
+              "x-ratelimit-reset-requests": "[REDACTED]",
+              "x-ratelimit-reset-tokens": "[REDACTED]",
+              "x-request-id": "[REDACTED]"
+            }
+          },
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "error": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+        "gradingResult": {
+          "pass": false,
+          "score": 0.6666666666666666,
+          "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+              "assertion": {
+                "type": "javascript",
+                "value": "file://evaluators/weighted_scorer.py"
+              }
+            }
+          ]
+        },
+        "id": "641919b4-e9ed-4eb6-9b05-326c85e3e789",
+        "latencyMs": 945,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate user stories from the following PRD.\n\nPRD:\nCustomers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n\nInclude:\n- User Story in plain text: \"As a <user>, I want <goal>, so that <reason>\"\n- Acceptance Criteria as bullet list\n- Do NOT use bold or markdown formatting\n",
+          "label": "User Story Prompt V1",
+          "config": {}
+        },
+        "promptId": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "promptIdx": 2,
+        "provider": {
+          "id": "groq:llama-3.1-8b-instant",
+          "label": "Groq Llama 3.1 8B Fast"
+        },
+        "response": {
+          "output": "Here are the user stories based on the provided PRD:\n\n### User Story 1: Enroll in Loyalty Program\n\nAs a customer, I want to be able to enroll in the loyalty program, so that I can start earning points on my purchases.\n\nAcceptance Criteria:\n- The customer can click on a \"Join Now\" or \"Enroll\" button to initiate the enrollment process.\n- The customer is required to provide a valid email address and other necessary information to complete the enrollment.\n- The customer receives a confirmation email after successful enrollment.\n- The customer's loyalty program account is created and linked to their email address.\n\n### User Story 2: Earn Points on Purchases\n\nAs a customer, I want to earn points on my purchases, so that I can accumulate points and redeem them for rewards.\n\nAcceptance Criteria:\n- The customer earns a specified number of points for each purchase, based on the purchase amount or other criteria.\n- The customer's points balance is updated in real-time after each purchase.\n- The customer can view their current points balance on their loyalty program account dashboard.\n- The customer receives a notification or email when they earn points.\n\n### User Story 3: Redeem Points for Rewards\n\nAs a customer, I want to be able to redeem my points for rewards, so that I can get something of value in return for my loyalty.\n\nAcceptance Criteria:\n- The customer can browse and select from a list of available rewards, such as discounts, free products, or exclusive experiences.\n- The customer can redeem their points for a reward by clicking on the \"Redeem\" button.\n- The customer receives a confirmation email or notification after successful redemption.\n- The customer's points balance is updated to reflect the redemption.\n- The customer can view their redeemed rewards on their loyalty program account dashboard.\n\n### User Story 4: View Points Balance and Redemption History\n\nAs a customer, I want to be able to view my points balance and redemption history, so that I can track my progress and see what I've earned.\n\nAcceptance Criteria:\n- The customer can view their current points balance on their loyalty program account dashboard.\n- The customer can view a history of their points earnings and redemptions on their loyalty program account dashboard.\n- The customer can filter their redemption history by date or reward type.\n- The customer can export their redemption history to a CSV file or other format.",
+          "tokenUsage": {
+            "cached": 595,
+            "total": 595
+          },
+          "cached": true,
+          "latencyMs": 945,
+          "finishReason": "stop",
+          "guardrails": {
+            "flagged": false
+          },
+          "metadata": {
+            "http": {
+              "status": 200,
+              "statusText": "OK",
+              "headers": {
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                "cf-cache-status": "[REDACTED]",
+                "cf-ray": "[REDACTED]",
+                "connection": "keep-alive",
+                "content-type": "application/json",
+                "date": "Tue, 16 Jun 2026 09:49:39 GMT",
+                "server": "cloudflare",
+                "set-cookie": "[REDACTED]",
+                "strict-transport-security": "max-age=15552000",
+                "transfer-encoding": "chunked",
+                "vary": "Origin",
+                "via": "[REDACTED]",
+                "x-groq-region": "bom",
+                "x-ratelimit-limit-requests": "[REDACTED]",
+                "x-ratelimit-limit-tokens": "[REDACTED]",
+                "x-ratelimit-remaining-requests": "[REDACTED]",
+                "x-ratelimit-remaining-tokens": "[REDACTED]",
+                "x-ratelimit-reset-requests": "[REDACTED]",
+                "x-ratelimit-reset-tokens": "[REDACTED]",
+                "x-request-id": "[REDACTED]"
+              }
+            }
+          }
+        },
+        "score": 0.6666666666666666,
+        "success": false,
+        "testCase": {
+          "description": "Loyalty Program - Weighted Score Eval",
+          "vars": {
+            "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "javascript",
+              "value": "file://evaluators/weighted_scorer.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 595,
+          "total": 595,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+        },
+        "metadata": {
+          "http": {
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+              "cf-cache-status": "[REDACTED]",
+              "cf-ray": "[REDACTED]",
+              "connection": "keep-alive",
+              "content-type": "application/json",
+              "date": "Tue, 16 Jun 2026 09:49:39 GMT",
+              "server": "cloudflare",
+              "set-cookie": "[REDACTED]",
+              "strict-transport-security": "max-age=15552000",
+              "transfer-encoding": "chunked",
+              "vary": "Origin",
+              "via": "[REDACTED]",
+              "x-groq-region": "bom",
+              "x-ratelimit-limit-requests": "[REDACTED]",
+              "x-ratelimit-limit-tokens": "[REDACTED]",
+              "x-ratelimit-remaining-requests": "[REDACTED]",
+              "x-ratelimit-remaining-tokens": "[REDACTED]",
+              "x-ratelimit-reset-requests": "[REDACTED]",
+              "x-ratelimit-reset-tokens": "[REDACTED]",
+              "x-request-id": "[REDACTED]"
+            }
+          },
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "error": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+        "gradingResult": {
+          "pass": false,
+          "score": 0.6666666666666666,
+          "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+              "assertion": {
+                "type": "javascript",
+                "value": "file://evaluators/weighted_scorer.py"
+              }
+            }
+          ]
+        },
+        "id": "ba3e8d18-72a3-4e47-8525-fb67822e8a73",
+        "latencyMs": 1124,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\nCustomers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n- Do NOT use bold or markdown formatting\n",
+          "label": "User Story Prompt V2",
+          "config": {}
+        },
+        "promptId": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "promptIdx": 3,
+        "provider": {
+          "id": "groq:llama-3.1-8b-instant",
+          "label": "Groq Llama 3.1 8B Fast"
+        },
+        "response": {
+          "output": "Here are the development-ready user stories based on the provided PRD:\n\n**User Story 1: Enroll in Loyalty Program**\n\nAs a customer, I want to be able to enroll in the loyalty program, so that I can start earning points on my purchases.\n\nAcceptance Criteria:\n- The customer can view the loyalty program enrollment page.\n- The customer can fill out the enrollment form with required information.\n- The customer receives a confirmation message after successful enrollment.\n\nGiven/When/Then Scenarios:\n- Given the customer is on the loyalty program enrollment page.\n- When the customer fills out the enrollment form with required information.\n- Then the customer receives a confirmation message and is enrolled in the loyalty program.\n\n**User Story 2: Earn Points on Purchases**\n\nAs a customer, I want to earn points on my purchases, so that I can accumulate points and redeem them for rewards.\n\nAcceptance Criteria:\n- The customer earns points for each purchase made.\n- The customer can view their earned points balance.\n- The points balance is updated in real-time after each purchase.\n\nGiven/When/Then Scenarios:\n- Given the customer has made a purchase.\n- When the customer's purchase is processed.\n- Then the customer earns points and their points balance is updated.\n\n**User Story 3: View Points Balance**\n\nAs a customer, I want to be able to view my points balance, so that I can track my progress and plan my rewards redemption.\n\nAcceptance Criteria:\n- The customer can view their points balance on the loyalty program dashboard.\n- The points balance is displayed in a user-friendly format.\n- The customer can view their points balance history.\n\nGiven/When/Then Scenarios:\n- Given the customer is logged in to their account.\n- When the customer views their loyalty program dashboard.\n- Then the customer can view their points balance and history.\n\n**User Story 4: Redeem Points for Rewards**\n\nAs a customer, I want to be able to redeem my points for rewards, so that I can enjoy the benefits of the loyalty program.\n\nAcceptance Criteria:\n- The customer can view available rewards on the loyalty program dashboard.\n- The customer can select a reward to redeem points for.\n- The customer receives a confirmation message after successful redemption.\n\nGiven/When/Then Scenarios:\n- Given the customer has sufficient points to redeem a reward.\n- When the customer selects a reward to redeem points for.\n- Then the customer receives a confirmation message and the reward is applied.\n\n**User Story 5: Update Points Balance**\n\nAs a customer, I want the points balance to be updated in real-time, so that I can track my progress accurately.\n\nAcceptance Criteria:\n- The points balance is updated immediately after each purchase.\n- The points balance is updated immediately after each redemption.\n- The customer can view their updated points balance in real-time.\n\nGiven/When/Then Scenarios:\n- Given the customer has made a purchase or redeemed points.\n- When the customer's purchase or redemption is processed.\n- Then the customer's points balance is updated in real-time.",
+          "tokenUsage": {
+            "cached": 744,
+            "total": 744
+          },
+          "cached": true,
+          "latencyMs": 1124,
+          "finishReason": "stop",
+          "guardrails": {
+            "flagged": false
+          },
+          "metadata": {
+            "http": {
+              "status": 200,
+              "statusText": "OK",
+              "headers": {
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                "cf-cache-status": "[REDACTED]",
+                "cf-ray": "[REDACTED]",
+                "connection": "keep-alive",
+                "content-type": "application/json",
+                "date": "Tue, 16 Jun 2026 09:49:40 GMT",
+                "server": "cloudflare",
+                "set-cookie": "[REDACTED]",
+                "strict-transport-security": "max-age=15552000",
+                "transfer-encoding": "chunked",
+                "vary": "Origin",
+                "via": "[REDACTED]",
+                "x-groq-region": "bom",
+                "x-ratelimit-limit-requests": "[REDACTED]",
+                "x-ratelimit-limit-tokens": "[REDACTED]",
+                "x-ratelimit-remaining-requests": "[REDACTED]",
+                "x-ratelimit-remaining-tokens": "[REDACTED]",
+                "x-ratelimit-reset-requests": "[REDACTED]",
+                "x-ratelimit-reset-tokens": "[REDACTED]",
+                "x-request-id": "[REDACTED]"
+              }
+            }
+          }
+        },
+        "score": 0.6666666666666666,
+        "success": false,
+        "testCase": {
+          "description": "Loyalty Program - Weighted Score Eval",
+          "vars": {
+            "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "javascript",
+              "value": "file://evaluators/weighted_scorer.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 744,
+          "total": 744,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+        },
+        "metadata": {
+          "http": {
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+              "cf-cache-status": "[REDACTED]",
+              "cf-ray": "[REDACTED]",
+              "connection": "keep-alive",
+              "content-type": "application/json",
+              "date": "Tue, 16 Jun 2026 09:49:40 GMT",
+              "server": "cloudflare",
+              "set-cookie": "[REDACTED]",
+              "strict-transport-security": "max-age=15552000",
+              "transfer-encoding": "chunked",
+              "vary": "Origin",
+              "via": "[REDACTED]",
+              "x-groq-region": "bom",
+              "x-ratelimit-limit-requests": "[REDACTED]",
+              "x-ratelimit-limit-tokens": "[REDACTED]",
+              "x-ratelimit-remaining-requests": "[REDACTED]",
+              "x-ratelimit-remaining-tokens": "[REDACTED]",
+              "x-ratelimit-reset-requests": "[REDACTED]",
+              "x-ratelimit-reset-tokens": "[REDACTED]",
+              "x-request-id": "[REDACTED]"
+            }
+          },
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "error": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+        "gradingResult": {
+          "pass": false,
+          "score": 0.3333333333333333,
+          "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Expected output to contain \"Acceptance Criteria\"",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+              "assertion": {
+                "type": "javascript",
+                "value": "file://evaluators/weighted_scorer.py"
+              }
+            }
+          ]
+        },
+        "id": "b953ef2a-6223-4da3-8ade-f9ca97afc577",
+        "latencyMs": 21,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate user stories from the following PRD.\n\nPRD:\nCustomers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n\nInclude:\n- User Story in plain text: \"As a <user>, I want <goal>, so that <reason>\"\n- Acceptance Criteria as bullet list\n- Do NOT use bold or markdown formatting\n",
+          "label": "User Story Prompt V1",
+          "config": {}
+        },
+        "promptId": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "promptIdx": 4,
+        "provider": {
+          "id": "google:gemini-2.5-flash",
+          "label": "Gemini 2.5 Flash"
+        },
+        "response": {
+          "output": "As a customer, I want to enroll in the loyalty program, so that I can start earning benefits from my purchases.\n* Customer can easily locate an option to join the loyalty program.\n* Customer can provide their required personal details (e.g., name, email) to sign up.\n* Customer receives an immediate confirmation of their successful enrollment.\n* Customer's account dashboard displays their new loyalty program status.\n\nAs a customer, I want to automatically earn points on my purchases, so that I can accumulate rewards effortlessly.\n* Points are calculated and awarded based on the total value of a completed purchase.\n* The correct number of points is added to the customer's loyalty account after each qualifying purchase.\n* Customer can view their updated point balance in their account.\n* Customer receives a confirmation (e.g., via email or on screen) showing points earned for a specific transaction.\n\nAs a customer, I want to redeem my accumulated points for rewards, so that I can enjoy exclusive benefits from my loyalty.\n* Customer can browse a catalog of available rewards and their corresponding point values.\n* Customer can select a reward they qualify for based on their current point balance.\n* The required points are successfully deducted from the customer's account upon redemption.\n* Customer receives a confirmation of their successful reward redemption.\n* Customer is provided with clear instructions on how to claim or use their redeemed reward.",
+          "tokenUsage": {
+            "cached": 829,
+            "total": 829,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 456,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0
+            }
+          },
+          "raw": {
+            "candidates": [
+              {
+                "content": {
+                  "parts": [
+                    {
+                      "text": "As a customer, I want to enroll in the loyalty program, so that I can start earning benefits from my purchases.\n* Customer can easily locate an option to join the loyalty program.\n* Customer can provide their required personal details (e.g., name, email) to sign up.\n* Customer receives an immediate confirmation of their successful enrollment.\n* Customer's account dashboard displays their new loyalty program status.\n\nAs a customer, I want to automatically earn points on my purchases, so that I can accumulate rewards effortlessly.\n* Points are calculated and awarded based on the total value of a completed purchase.\n* The correct number of points is added to the customer's loyalty account after each qualifying purchase.\n* Customer can view their updated point balance in their account.\n* Customer receives a confirmation (e.g., via email or on screen) showing points earned for a specific transaction.\n\nAs a customer, I want to redeem my accumulated points for rewards, so that I can enjoy exclusive benefits from my loyalty.\n* Customer can browse a catalog of available rewards and their corresponding point values.\n* Customer can select a reward they qualify for based on their current point balance.\n* The required points are successfully deducted from the customer's account upon redemption.\n* Customer receives a confirmation of their successful reward redemption.\n* Customer is provided with clear instructions on how to claim or use their redeemed reward."
+                    }
+                  ],
+                  "role": "model"
+                },
+                "finishReason": "STOP",
+                "index": 0
+              }
+            ],
+            "usageMetadata": {
+              "promptTokenCount": 82,
+              "candidatesTokenCount": 291,
+              "totalTokenCount": 829,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 82
+                }
+              ],
+              "thoughtsTokenCount": 456,
+              "serviceTier": "standard"
+            },
+            "modelVersion": "gemini-2.5-flash",
+            "responseId": "NRwxavHyHIftg8UPxc6lqAI"
+          },
+          "cached": true,
+          "metadata": {}
+        },
+        "score": 0.3333333333333333,
+        "success": false,
+        "testCase": {
+          "description": "Loyalty Program - Weighted Score Eval",
+          "vars": {
+            "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "javascript",
+              "value": "file://evaluators/weighted_scorer.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 829,
+          "total": 829,
+          "numRequests": 0,
+          "completionDetails": {
+            "reasoning": 456,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "error": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+        "gradingResult": {
+          "pass": false,
+          "score": 0.6666666666666666,
+          "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+              "assertion": {
+                "type": "javascript",
+                "value": "file://evaluators/weighted_scorer.py"
+              }
+            }
+          ]
+        },
+        "id": "eb94b296-5ad9-4311-92a1-a72f97364a0b",
+        "latencyMs": 5,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\nCustomers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n- Do NOT use bold or markdown formatting\n",
+          "label": "User Story Prompt V2",
+          "config": {}
+        },
+        "promptId": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "promptIdx": 5,
+        "provider": {
+          "id": "google:gemini-2.5-flash",
+          "label": "Gemini 2.5 Flash"
+        },
+        "response": {
+          "output": "User Story 1: Enroll in a loyalty program\n\nAs a customer, I want to enroll in the loyalty program, so that I can start earning rewards.\n\nAcceptance Criteria:\nThe customer can find a clear option to join the loyalty program.\nThe enrollment process is simple and requires minimal information.\nUpon successful enrollment, the customer receives a confirmation.\nThe customer's account is updated to reflect loyalty program membership.\nCustomers can only enroll once.\n\nGiven/When/Then Scenarios:\n\nScenario 1: Successful enrollment for a new customer\nGiven I am a registered customer who is not yet enrolled in the loyalty program,\nWhen I navigate to the loyalty program enrollment page and submit my details,\nThen I should receive a confirmation message that I have successfully joined the program,\nAnd my account status should reflect my loyalty program membership.\n\nScenario 2: Attempt to enroll again\nGiven I am a registered customer who is already enrolled in the loyalty program,\nWhen I attempt to enroll in the loyalty program again,\nThen I should be informed that I am already a member,\nAnd my membership status should remain unchanged.\n\nScenario 3: Enrollment with missing required information\nGiven I am a registered customer who is not yet enrolled in the loyalty program,\nWhen I attempt to enroll in the loyalty program without providing all required information,\nThen I should receive an error message indicating which fields are missing,\nAnd I should not be enrolled in the loyalty program.\n\nUser Story 2: Earn points on eligible purchases\n\nAs a loyalty program member, I want to automatically earn points when I make an eligible purchase, so that I can accumulate points towards future rewards.\n\nAcceptance Criteria:\nPoints are automatically calculated and added to the member's account upon completion of an eligible purchase.\nThe points earned are visible in the member's loyalty program dashboard.\nPoints are only awarded for eligible purchases (e.g., after successful payment, excluding returns).\nThe system accurately calculates points based on a predefined earning rate.\nRefunded purchases should result in points being deducted.\n\nGiven/When/Then Scenarios:\n\nScenario 1: Earning points on a successful purchase\nGiven I am a loyalty program member,\nAnd I have an empty points balance,\nWhen I complete an eligible purchase of $100 with an earning rate of 1 point per $1,\nThen my points balance should increase by 100 points,\nAnd I should see the updated points balance in my loyalty dashboard.\n\nScenario 2: Points deduction for a refunded purchase\nGiven I am a loyalty program member,\nAnd I have previously earned 100 points from a $100 purchase,\nWhen I return the items from that $100 purchase and receive a full refund,\nThen my points balance should decrease by 100 points,\nAnd I should see the updated points balance in my loyalty dashboard.\n\nScenario 3: Purchase of ineligible items\nGiven I am a loyalty program member,\nAnd I have a current points balance,\nWhen I make a purchase that includes only items designated as ineligible for points earning,\nThen my points balance should remain unchanged,\nAnd no new points should be added to my account for this transaction.\n\nUser Story 3: Redeem points for a reward\n\nAs a loyalty program member, I want to be able to redeem my accumulated points for available rewards, so that I can benefit from my loyalty.\n\nAcceptance Criteria:\nMembers can view a catalog of available rewards.\nEach reward clearly states its point cost.\nMembers can redeem points for a reward if they have sufficient points.\nUpon successful redemption, points are deducted from the member's account.\nThe redeemed reward is delivered or made accessible to the member.\nMembers cannot redeem points if they do not have enough points.\n\nGiven/When/Then Scenarios:\n\nScenario 1: Successful redemption of a reward\nGiven I am a loyalty program member,\nAnd I have 500 points in my account,\nAnd a reward costing 300 points is available,\nWhen I select the reward and confirm its redemption,\nThen my points balance should decrease to 200 points,\nAnd I should receive confirmation that the reward has been redeemed.\n\nScenario 2: Attempt to redeem a reward with insufficient points\nGiven I am a loyalty program member,\nAnd I have 100 points in my account,\nAnd a reward costing 300 points is available,\nWhen I attempt to redeem the reward,\nThen I should receive an error message indicating insufficient points,\nAnd my points balance should remain at 100 points.\n\nScenario 3: Redemption of multiple rewards\nGiven I am a loyalty program member,\nAnd I have 1000 points in my account,\nAnd two rewards are available, one costing 300 points and another costing 500 points,\nWhen I redeem the 300-point reward, and then redeem the 500-point reward,\nThen my points balance should first become 700 points, and then 200 points,\nAnd I should receive confirmation for both redeemed rewards.",
+          "tokenUsage": {
+            "cached": 2596,
+            "total": 2596,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 1420,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0
+            }
+          },
+          "raw": {
+            "candidates": [
+              {
+                "content": {
+                  "parts": [
+                    {
+                      "text": "User Story 1: Enroll in a loyalty program\n\nAs a customer, I want to enroll in the loyalty program, so that I can start earning rewards.\n\nAcceptance Criteria:\nThe customer can find a clear option to join the loyalty program.\nThe enrollment process is simple and requires minimal information.\nUpon successful enrollment, the customer receives a confirmation.\nThe customer's account is updated to reflect loyalty program membership.\nCustomers can only enroll once.\n\nGiven/When/Then Scenarios:\n\nScenario 1: Successful enrollment for a new customer\nGiven I am a registered customer who is not yet enrolled in the loyalty program,\nWhen I navigate to the loyalty program enrollment page and submit my details,\nThen I should receive a confirmation message that I have successfully joined the program,\nAnd my account status should reflect my loyalty program membership.\n\nScenario 2: Attempt to enroll again\nGiven I am a registered customer who is already enrolled in the loyalty program,\nWhen I attempt to enroll in the loyalty program again,\nThen I should be informed that I am already a member,\nAnd my membership status should remain unchanged.\n\nScenario 3: Enrollment with missing required information\nGiven I am a registered customer who is not yet enrolled in the loyalty program,\nWhen I attempt to enroll in the loyalty program without providing all required information,\nThen I should receive an error message indicating which fields are missing,\nAnd I should not be enrolled in the loyalty program.\n\nUser Story 2: Earn points on eligible purchases\n\nAs a loyalty program member, I want to automatically earn points when I make an eligible purchase, so that I can accumulate points towards future rewards.\n\nAcceptance Criteria:\nPoints are automatically calculated and added to the member's account upon completion of an eligible purchase.\nThe points earned are visible in the member's loyalty program dashboard.\nPoints are only awarded for eligible purchases (e.g., after successful payment, excluding returns).\nThe system accurately calculates points based on a predefined earning rate.\nRefunded purchases should result in points being deducted.\n\nGiven/When/Then Scenarios:\n\nScenario 1: Earning points on a successful purchase\nGiven I am a loyalty program member,\nAnd I have an empty points balance,\nWhen I complete an eligible purchase of $100 with an earning rate of 1 point per $1,\nThen my points balance should increase by 100 points,\nAnd I should see the updated points balance in my loyalty dashboard.\n\nScenario 2: Points deduction for a refunded purchase\nGiven I am a loyalty program member,\nAnd I have previously earned 100 points from a $100 purchase,\nWhen I return the items from that $100 purchase and receive a full refund,\nThen my points balance should decrease by 100 points,\nAnd I should see the updated points balance in my loyalty dashboard.\n\nScenario 3: Purchase of ineligible items\nGiven I am a loyalty program member,\nAnd I have a current points balance,\nWhen I make a purchase that includes only items designated as ineligible for points earning,\nThen my points balance should remain unchanged,\nAnd no new points should be added to my account for this transaction.\n\nUser Story 3: Redeem points for a reward\n\nAs a loyalty program member, I want to be able to redeem my accumulated points for available rewards, so that I can benefit from my loyalty.\n\nAcceptance Criteria:\nMembers can view a catalog of available rewards.\nEach reward clearly states its point cost.\nMembers can redeem points for a reward if they have sufficient points.\nUpon successful redemption, points are deducted from the member's account.\nThe redeemed reward is delivered or made accessible to the member.\nMembers cannot redeem points if they do not have enough points.\n\nGiven/When/Then Scenarios:\n\nScenario 1: Successful redemption of a reward\nGiven I am a loyalty program member,\nAnd I have 500 points in my account,\nAnd a reward costing 300 points is available,\nWhen I select the reward and confirm its redemption,\nThen my points balance should decrease to 200 points,\nAnd I should receive confirmation that the reward has been redeemed.\n\nScenario 2: Attempt to redeem a reward with insufficient points\nGiven I am a loyalty program member,\nAnd I have 100 points in my account,\nAnd a reward costing 300 points is available,\nWhen I attempt to redeem the reward,\nThen I should receive an error message indicating insufficient points,\nAnd my points balance should remain at 100 points.\n\nScenario 3: Redemption of multiple rewards\nGiven I am a loyalty program member,\nAnd I have 1000 points in my account,\nAnd two rewards are available, one costing 300 points and another costing 500 points,\nWhen I redeem the 300-point reward, and then redeem the 500-point reward,\nThen my points balance should first become 700 points, and then 200 points,\nAnd I should receive confirmation for both redeemed rewards."
+                    }
+                  ],
+                  "role": "model"
+                },
+                "finishReason": "STOP",
+                "index": 0
+              }
+            ],
+            "usageMetadata": {
+              "promptTokenCount": 96,
+              "candidatesTokenCount": 1080,
+              "totalTokenCount": 2596,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 96
+                }
+              ],
+              "thoughtsTokenCount": 1420,
+              "serviceTier": "standard"
+            },
+            "modelVersion": "gemini-2.5-flash",
+            "responseId": "Ohwxasv3HLOz4-EPzYzCyQ8"
+          },
+          "cached": true,
+          "metadata": {}
+        },
+        "score": 0.6666666666666666,
+        "success": false,
+        "testCase": {
+          "description": "Loyalty Program - Weighted Score Eval",
+          "vars": {
+            "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "javascript",
+              "value": "file://evaluators/weighted_scorer.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 2596,
+          "total": 2596,
+          "numRequests": 0,
+          "completionDetails": {
+            "reasoning": 1420,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "error": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+        "gradingResult": {
+          "pass": false,
+          "score": 0.6666666666666666,
+          "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+              "assertion": {
+                "type": "javascript",
+                "value": "file://evaluators/weighted_scorer.py"
+              }
+            }
+          ]
+        },
+        "id": "9aab3b19-ff98-4ebb-bd3b-66ced569cea1",
+        "latencyMs": 1910,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate user stories from the following PRD.\n\nPRD:\nUsers should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n\nInclude:\n- User Story in plain text: \"As a <user>, I want <goal>, so that <reason>\"\n- Acceptance Criteria as bullet list\n- Do NOT use bold or markdown formatting\n",
+          "label": "User Story Prompt V1",
+          "config": {}
+        },
+        "promptId": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "promptIdx": 0,
+        "provider": {
+          "id": "groq:llama-3.3-70b-versatile",
+          "label": "Groq Llama 3.3 70B"
+        },
+        "response": {
+          "output": "User Story: As a customer, I want to add items to my cart, so that I can purchase the products I am interested in\nAcceptance Criteria:\n* The user can select items from the product list and add them to the cart\n* The cart displays the total number of items and the total cost\n* The user can view the items in the cart and remove items if needed\n* The cart is updated in real-time as items are added or removed\n\nUser Story: As a customer, I want to apply discount coupons, so that I can get a discount on my purchase\nAcceptance Criteria:\n* The user can enter a discount coupon code on the checkout page\n* The system checks the validity of the coupon code and applies the discount if it is valid\n* The discount amount is subtracted from the total cost of the items in the cart\n* The user can see the discounted amount on the checkout page\n\nUser Story: As a customer, I want to complete checkout using credit card, so that I can pay for my purchase\nAcceptance Criteria:\n* The user can select credit card as the payment method on the checkout page\n* The system prompts the user to enter their credit card details\n* The system checks the validity of the credit card details and processes the payment\n* The user receives a confirmation of the payment and the order is marked as paid\n\nUser Story: As a customer, I want to complete checkout using UPI payment, so that I can pay for my purchase\nAcceptance Criteria:\n* The user can select UPI as the payment method on the checkout page\n* The system prompts the user to enter their UPI details\n* The system checks the validity of the UPI details and processes the payment\n* The user receives a confirmation of the payment and the order is marked as paid",
+          "tokenUsage": {
+            "cached": 485,
+            "total": 485
+          },
+          "cached": true,
+          "latencyMs": 1910,
+          "finishReason": "stop",
+          "guardrails": {
+            "flagged": false
+          },
+          "metadata": {
+            "http": {
+              "status": 200,
+              "statusText": "OK",
+              "headers": {
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                "cf-cache-status": "[REDACTED]",
+                "cf-ray": "[REDACTED]",
+                "connection": "keep-alive",
+                "content-type": "application/json",
+                "date": "Tue, 16 Jun 2026 09:50:26 GMT",
+                "server": "cloudflare",
+                "set-cookie": "[REDACTED]",
+                "strict-transport-security": "max-age=15552000",
+                "transfer-encoding": "chunked",
+                "vary": "Origin",
+                "via": "[REDACTED]",
+                "x-groq-region": "bom",
+                "x-ratelimit-limit-requests": "[REDACTED]",
+                "x-ratelimit-limit-tokens": "[REDACTED]",
+                "x-ratelimit-remaining-requests": "[REDACTED]",
+                "x-ratelimit-remaining-tokens": "[REDACTED]",
+                "x-ratelimit-reset-requests": "[REDACTED]",
+                "x-ratelimit-reset-tokens": "[REDACTED]",
+                "x-request-id": "[REDACTED]"
+              }
+            }
+          }
+        },
+        "score": 0.6666666666666666,
+        "success": false,
+        "testCase": {
+          "description": "E-Commerce Checkout - Weighted Score Eval",
+          "vars": {
+            "prd": "Users should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "javascript",
+              "value": "file://evaluators/weighted_scorer.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 1,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 485,
+          "total": 485,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Users should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n"
+        },
+        "metadata": {
+          "http": {
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+              "cf-cache-status": "[REDACTED]",
+              "cf-ray": "[REDACTED]",
+              "connection": "keep-alive",
+              "content-type": "application/json",
+              "date": "Tue, 16 Jun 2026 09:50:26 GMT",
+              "server": "cloudflare",
+              "set-cookie": "[REDACTED]",
+              "strict-transport-security": "max-age=15552000",
+              "transfer-encoding": "chunked",
+              "vary": "Origin",
+              "via": "[REDACTED]",
+              "x-groq-region": "bom",
+              "x-ratelimit-limit-requests": "[REDACTED]",
+              "x-ratelimit-limit-tokens": "[REDACTED]",
+              "x-ratelimit-remaining-requests": "[REDACTED]",
+              "x-ratelimit-remaining-tokens": "[REDACTED]",
+              "x-ratelimit-reset-requests": "[REDACTED]",
+              "x-ratelimit-reset-tokens": "[REDACTED]",
+              "x-request-id": "[REDACTED]"
+            }
+          },
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "error": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+        "gradingResult": {
+          "pass": false,
+          "score": 0.6666666666666666,
+          "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+              "assertion": {
+                "type": "javascript",
+                "value": "file://evaluators/weighted_scorer.py"
+              }
+            }
+          ]
+        },
+        "id": "5a2458ad-0586-4efd-bed1-c682349b2ccb",
+        "latencyMs": 1451,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\nUsers should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n- Do NOT use bold or markdown formatting\n",
+          "label": "User Story Prompt V2",
+          "config": {}
+        },
+        "promptId": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "promptIdx": 1,
+        "provider": {
+          "id": "groq:llama-3.3-70b-versatile",
+          "label": "Groq Llama 3.3 70B"
+        },
+        "response": {
+          "output": "As a customer, I want to be able to add items to my cart, so that I can purchase multiple items in a single transaction.\nAcceptance Criteria:\n- The system allows users to add items to their cart.\n- The system displays the items added to the cart.\n- The system updates the cart total after adding an item.\nGiven the user is on the product page, when the user clicks the add to cart button, then the item is added to the cart and the cart total is updated.\n\nAs a customer, I want to be able to apply discount coupons, so that I can get a discount on my purchase.\nAcceptance Criteria:\n- The system allows users to enter a discount coupon code.\n- The system applies the discount to the cart total after entering a valid coupon code.\n- The system displays an error message if the coupon code is invalid or expired.\nGiven the user is on the cart page, when the user enters a valid coupon code and clicks apply, then the discount is applied to the cart total and the updated total is displayed.\n\nAs a customer, I want to be able to complete checkout using credit card, so that I can pay for my purchase using my credit card.\nAcceptance Criteria:\n- The system allows users to select credit card as a payment option.\n- The system prompts the user to enter their credit card details.\n- The system processes the credit card payment and updates the order status.\nGiven the user is on the checkout page, when the user selects credit card as the payment option and enters their credit card details, then the system processes the payment and updates the order status to paid.\n\nAs a customer, I want to be able to complete checkout using UPI payment, so that I can pay for my purchase using UPI.\nAcceptance Criteria:\n- The system allows users to select UPI as a payment option.\n- The system prompts the user to enter their UPI details.\n- The system processes the UPI payment and updates the order status.\nGiven the user is on the checkout page, when the user selects UPI as the payment option and enters their UPI details, then the system processes the payment and updates the order status to paid.\n\nAs a customer, I want the system to handle payment failures, so that I can retry the payment or choose an alternative payment option.\nAcceptance Criteria:\n- The system displays an error message if the payment fails.\n- The system allows the user to retry the payment.\n- The system allows the user to choose an alternative payment option.\nGiven the user is on the checkout page, when the payment fails, then the system displays an error message and allows the user to retry the payment or choose an alternative payment option.",
+          "tokenUsage": {
+            "cached": 673,
+            "total": 673
+          },
+          "cached": true,
+          "latencyMs": 1451,
+          "finishReason": "stop",
+          "guardrails": {
+            "flagged": false
+          },
+          "metadata": {
+            "http": {
+              "status": 200,
+              "statusText": "OK",
+              "headers": {
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                "cf-cache-status": "[REDACTED]",
+                "cf-ray": "[REDACTED]",
+                "connection": "keep-alive",
+                "content-type": "application/json",
+                "date": "Tue, 16 Jun 2026 09:50:28 GMT",
+                "server": "cloudflare",
+                "set-cookie": "[REDACTED]",
+                "strict-transport-security": "max-age=15552000",
+                "transfer-encoding": "chunked",
+                "vary": "Origin",
+                "via": "[REDACTED]",
+                "x-groq-region": "bom",
+                "x-ratelimit-limit-requests": "[REDACTED]",
+                "x-ratelimit-limit-tokens": "[REDACTED]",
+                "x-ratelimit-remaining-requests": "[REDACTED]",
+                "x-ratelimit-remaining-tokens": "[REDACTED]",
+                "x-ratelimit-reset-requests": "[REDACTED]",
+                "x-ratelimit-reset-tokens": "[REDACTED]",
+                "x-request-id": "[REDACTED]"
+              }
+            }
+          }
+        },
+        "score": 0.6666666666666666,
+        "success": false,
+        "testCase": {
+          "description": "E-Commerce Checkout - Weighted Score Eval",
+          "vars": {
+            "prd": "Users should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "javascript",
+              "value": "file://evaluators/weighted_scorer.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 1,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 673,
+          "total": 673,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Users should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n"
+        },
+        "metadata": {
+          "http": {
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+              "cf-cache-status": "[REDACTED]",
+              "cf-ray": "[REDACTED]",
+              "connection": "keep-alive",
+              "content-type": "application/json",
+              "date": "Tue, 16 Jun 2026 09:50:28 GMT",
+              "server": "cloudflare",
+              "set-cookie": "[REDACTED]",
+              "strict-transport-security": "max-age=15552000",
+              "transfer-encoding": "chunked",
+              "vary": "Origin",
+              "via": "[REDACTED]",
+              "x-groq-region": "bom",
+              "x-ratelimit-limit-requests": "[REDACTED]",
+              "x-ratelimit-limit-tokens": "[REDACTED]",
+              "x-ratelimit-remaining-requests": "[REDACTED]",
+              "x-ratelimit-remaining-tokens": "[REDACTED]",
+              "x-ratelimit-reset-requests": "[REDACTED]",
+              "x-ratelimit-reset-tokens": "[REDACTED]",
+              "x-request-id": "[REDACTED]"
+            }
+          },
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "error": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+        "gradingResult": {
+          "pass": false,
+          "score": 0.6666666666666666,
+          "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+              "assertion": {
+                "type": "javascript",
+                "value": "file://evaluators/weighted_scorer.py"
+              }
+            }
+          ]
+        },
+        "id": "e2a11de7-58de-42b5-8465-9dd629b6b31f",
+        "latencyMs": 1095,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate user stories from the following PRD.\n\nPRD:\nUsers should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n\nInclude:\n- User Story in plain text: \"As a <user>, I want <goal>, so that <reason>\"\n- Acceptance Criteria as bullet list\n- Do NOT use bold or markdown formatting\n",
+          "label": "User Story Prompt V1",
+          "config": {}
+        },
+        "promptId": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "promptIdx": 2,
+        "provider": {
+          "id": "groq:llama-3.1-8b-instant",
+          "label": "Groq Llama 3.1 8B Fast"
+        },
+        "response": {
+          "output": "Here are the user stories based on the provided PRD:\n\n**User Story 1: Add Items to Cart**\n\nAs a customer, I want to be able to add items to my cart, so that I can select multiple items to purchase.\n\nAcceptance Criteria:\n- The user can view a list of available products on the website.\n- The user can select one or multiple products to add to their cart.\n- The user can view the products they have added to their cart.\n- The user can remove products from their cart.\n\n**User Story 2: Apply Discount Coupons**\n\nAs a customer, I want to be able to apply discount coupons to my cart, so that I can receive a discount on my purchase.\n\nAcceptance Criteria:\n- The user can view a list of available discount coupons on the website.\n- The user can enter a valid discount coupon code in the cart.\n- The system applies the discount to the total cart value.\n- The user can view the updated cart value after applying the discount coupon.\n\n**User Story 3: Complete Checkout using Credit Card**\n\nAs a customer, I want to be able to complete checkout using a credit card, so that I can make a secure payment.\n\nAcceptance Criteria:\n- The user can view their cart and select the payment method as credit card.\n- The user can enter their credit card details (card number, expiration date, CVV).\n- The system verifies the credit card details and processes the payment.\n- The user receives a confirmation of successful payment.\n\n**User Story 4: Complete Checkout using UPI Payment**\n\nAs a customer, I want to be able to complete checkout using UPI payment, so that I can make a secure payment.\n\nAcceptance Criteria:\n- The user can view their cart and select the payment method as UPI.\n- The user can enter their UPI ID and authorize the payment.\n- The system verifies the UPI ID and processes the payment.\n- The user receives a confirmation of successful payment.\n\n**User Story 5: Checkout Flow**\n\nAs a customer, I want to be able to complete the checkout process smoothly, so that I can make a purchase without any issues.\n\nAcceptance Criteria:\n- The user can view their cart and select the shipping address.\n- The user can select the payment method and enter the required details.\n- The system processes the payment and updates the order status.\n- The user receives a confirmation of successful payment and order details.",
+          "tokenUsage": {
+            "cached": 608,
+            "total": 608
+          },
+          "cached": true,
+          "latencyMs": 1095,
+          "finishReason": "stop",
+          "guardrails": {
+            "flagged": false
+          },
+          "metadata": {
+            "http": {
+              "status": 200,
+              "statusText": "OK",
+              "headers": {
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                "cf-cache-status": "[REDACTED]",
+                "cf-ray": "[REDACTED]",
+                "connection": "keep-alive",
+                "content-type": "application/json",
+                "date": "Tue, 16 Jun 2026 09:50:30 GMT",
+                "server": "cloudflare",
+                "set-cookie": "[REDACTED]",
+                "strict-transport-security": "max-age=15552000",
+                "transfer-encoding": "chunked",
+                "vary": "Origin",
+                "via": "[REDACTED]",
+                "x-groq-region": "bom",
+                "x-ratelimit-limit-requests": "[REDACTED]",
+                "x-ratelimit-limit-tokens": "[REDACTED]",
+                "x-ratelimit-remaining-requests": "[REDACTED]",
+                "x-ratelimit-remaining-tokens": "[REDACTED]",
+                "x-ratelimit-reset-requests": "[REDACTED]",
+                "x-ratelimit-reset-tokens": "[REDACTED]",
+                "x-request-id": "[REDACTED]"
+              }
+            }
+          }
+        },
+        "score": 0.6666666666666666,
+        "success": false,
+        "testCase": {
+          "description": "E-Commerce Checkout - Weighted Score Eval",
+          "vars": {
+            "prd": "Users should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "javascript",
+              "value": "file://evaluators/weighted_scorer.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 1,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 608,
+          "total": 608,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Users should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n"
+        },
+        "metadata": {
+          "http": {
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+              "cf-cache-status": "[REDACTED]",
+              "cf-ray": "[REDACTED]",
+              "connection": "keep-alive",
+              "content-type": "application/json",
+              "date": "Tue, 16 Jun 2026 09:50:30 GMT",
+              "server": "cloudflare",
+              "set-cookie": "[REDACTED]",
+              "strict-transport-security": "max-age=15552000",
+              "transfer-encoding": "chunked",
+              "vary": "Origin",
+              "via": "[REDACTED]",
+              "x-groq-region": "bom",
+              "x-ratelimit-limit-requests": "[REDACTED]",
+              "x-ratelimit-limit-tokens": "[REDACTED]",
+              "x-ratelimit-remaining-requests": "[REDACTED]",
+              "x-ratelimit-remaining-tokens": "[REDACTED]",
+              "x-ratelimit-reset-requests": "[REDACTED]",
+              "x-ratelimit-reset-tokens": "[REDACTED]",
+              "x-request-id": "[REDACTED]"
+            }
+          },
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "error": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+        "gradingResult": {
+          "pass": false,
+          "score": 0.6666666666666666,
+          "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+              "assertion": {
+                "type": "javascript",
+                "value": "file://evaluators/weighted_scorer.py"
+              }
+            }
+          ]
+        },
+        "id": "54578eb2-0662-4ce0-8e5f-4989ebfd8f74",
+        "latencyMs": 1097,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\nUsers should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n- Do NOT use bold or markdown formatting\n",
+          "label": "User Story Prompt V2",
+          "config": {}
+        },
+        "promptId": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "promptIdx": 3,
+        "provider": {
+          "id": "groq:llama-3.1-8b-instant",
+          "label": "Groq Llama 3.1 8B Fast"
+        },
+        "response": {
+          "output": "Here are the development-ready user stories based on the provided PRD:\n\n**User Story 1: Add Item to Cart**\n\nAs a customer, I want to be able to add items to my cart, so that I can purchase them later.\n\nAcceptance Criteria:\n- The user can view the product details page.\n- The user can click the \"Add to Cart\" button.\n- The item is added to the cart with the correct quantity.\n- The cart is updated to reflect the new item.\n\nGiven/When/Then Scenarios:\n- Given the user is on the product details page.\n- When the user clicks the \"Add to Cart\" button.\n- Then the item is added to the cart and the cart is updated.\n\n**User Story 2: Apply Discount Coupon**\n\nAs a customer, I want to be able to apply discount coupons to my cart, so that I can get a discount on my purchase.\n\nAcceptance Criteria:\n- The user can view the cart page.\n- The user can enter a valid discount coupon code.\n- The discount is applied to the cart total.\n- The cart is updated to reflect the discount.\n\nGiven/When/Then Scenarios:\n- Given the user is on the cart page.\n- When the user enters a valid discount coupon code.\n- Then the discount is applied to the cart total and the cart is updated.\n\n**User Story 3: Complete Checkout with Credit Card**\n\nAs a customer, I want to be able to complete checkout using a credit card, so that I can pay for my purchase securely.\n\nAcceptance Criteria:\n- The user can view the checkout page.\n- The user can enter their credit card details.\n- The payment is processed successfully.\n- The order is completed and the user is redirected to a confirmation page.\n\nGiven/When/Then Scenarios:\n- Given the user is on the checkout page.\n- When the user enters their credit card details and submits the payment.\n- Then the payment is processed successfully and the order is completed.\n\n**User Story 4: Complete Checkout with UPI Payment**\n\nAs a customer, I want to be able to complete checkout using UPI payment, so that I can pay for my purchase securely.\n\nAcceptance Criteria:\n- The user can view the checkout page.\n- The user can select UPI as the payment method.\n- The user is redirected to the UPI payment gateway.\n- The payment is processed successfully.\n- The order is completed and the user is redirected to a confirmation page.\n\nGiven/When/Then Scenarios:\n- Given the user is on the checkout page.\n- When the user selects UPI as the payment method.\n- Then the user is redirected to the UPI payment gateway and the payment is processed successfully.\n\n**User Story 5: Validate Payment Details**\n\nAs a customer, I want to be able to validate my payment details, so that I can ensure my payment is processed correctly.\n\nAcceptance Criteria:\n- The user can view the payment details page.\n- The payment details are validated correctly.\n- The user is notified of any payment errors.\n\nGiven/When/Then Scenarios:\n- Given the user is on the payment details page.\n- When the user enters their payment details.\n- Then the payment details are validated correctly and the user is notified of any payment errors.",
+          "tokenUsage": {
+            "cached": 795,
+            "total": 795
+          },
+          "cached": true,
+          "latencyMs": 1097,
+          "finishReason": "stop",
+          "guardrails": {
+            "flagged": false
+          },
+          "metadata": {
+            "http": {
+              "status": 200,
+              "statusText": "OK",
+              "headers": {
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                "cf-cache-status": "[REDACTED]",
+                "cf-ray": "[REDACTED]",
+                "connection": "keep-alive",
+                "content-type": "application/json",
+                "date": "Tue, 16 Jun 2026 09:50:31 GMT",
+                "server": "cloudflare",
+                "set-cookie": "[REDACTED]",
+                "strict-transport-security": "max-age=15552000",
+                "transfer-encoding": "chunked",
+                "vary": "Origin",
+                "via": "[REDACTED]",
+                "x-groq-region": "bom",
+                "x-ratelimit-limit-requests": "[REDACTED]",
+                "x-ratelimit-limit-tokens": "[REDACTED]",
+                "x-ratelimit-remaining-requests": "[REDACTED]",
+                "x-ratelimit-remaining-tokens": "[REDACTED]",
+                "x-ratelimit-reset-requests": "[REDACTED]",
+                "x-ratelimit-reset-tokens": "[REDACTED]",
+                "x-request-id": "[REDACTED]"
+              }
+            }
+          }
+        },
+        "score": 0.6666666666666666,
+        "success": false,
+        "testCase": {
+          "description": "E-Commerce Checkout - Weighted Score Eval",
+          "vars": {
+            "prd": "Users should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "javascript",
+              "value": "file://evaluators/weighted_scorer.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 1,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 795,
+          "total": 795,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Users should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n"
+        },
+        "metadata": {
+          "http": {
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+              "cf-cache-status": "[REDACTED]",
+              "cf-ray": "[REDACTED]",
+              "connection": "keep-alive",
+              "content-type": "application/json",
+              "date": "Tue, 16 Jun 2026 09:50:31 GMT",
+              "server": "cloudflare",
+              "set-cookie": "[REDACTED]",
+              "strict-transport-security": "max-age=15552000",
+              "transfer-encoding": "chunked",
+              "vary": "Origin",
+              "via": "[REDACTED]",
+              "x-groq-region": "bom",
+              "x-ratelimit-limit-requests": "[REDACTED]",
+              "x-ratelimit-limit-tokens": "[REDACTED]",
+              "x-ratelimit-remaining-requests": "[REDACTED]",
+              "x-ratelimit-remaining-tokens": "[REDACTED]",
+              "x-ratelimit-reset-requests": "[REDACTED]",
+              "x-ratelimit-reset-tokens": "[REDACTED]",
+              "x-request-id": "[REDACTED]"
+            }
+          },
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "error": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+        "gradingResult": {
+          "pass": false,
+          "score": 0.6666666666666666,
+          "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+              "assertion": {
+                "type": "javascript",
+                "value": "file://evaluators/weighted_scorer.py"
+              }
+            }
+          ]
+        },
+        "id": "ae437c95-5654-4722-90a1-cc28f852730e",
+        "latencyMs": 7,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate user stories from the following PRD.\n\nPRD:\nUsers should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n\nInclude:\n- User Story in plain text: \"As a <user>, I want <goal>, so that <reason>\"\n- Acceptance Criteria as bullet list\n- Do NOT use bold or markdown formatting\n",
+          "label": "User Story Prompt V1",
+          "config": {}
+        },
+        "promptId": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "promptIdx": 4,
+        "provider": {
+          "id": "google:gemini-2.5-flash",
+          "label": "Gemini 2.5 Flash"
+        },
+        "response": {
+          "output": "Here are the user stories based on the provided PRD:\n\nAs a shopper, I want to add items to my cart, so that I can purchase desired products.\nAcceptance Criteria:\n- Shopper can browse available products.\n- Shopper can select a product to add to the cart.\n- Shopper can specify the quantity of a product to add.\n- Shopper can view the contents of their shopping cart.\n- Shopper can remove an item from their cart.\n- Shopper can update the quantity of an item in their cart.\n\nAs a shopper, I want to apply discount coupons, so that I can save money on my purchase.\nAcceptance Criteria:\n- Shopper can enter a coupon code in the cart or checkout page.\n- System validates the entered coupon code.\n- If the coupon is valid, the discounted price is reflected in the cart total.\n- Shopper can see the original total, the discount amount, and the new total.\n- If the coupon is invalid or expired, an error message is displayed.\n- Shopper can remove an applied coupon.\n\nAs a shopper, I want to complete checkout using a credit card, so that I can pay for my order.\nAcceptance Criteria:\n- Shopper can select \"Credit Card\" as a payment option.\n- Shopper is prompted to enter their credit card details (card number, expiry date, CVV, cardholder name).\n- System validates the format of the entered credit card details.\n- System processes the credit card payment.\n- Upon successful payment, Shopper receives an order confirmation.\n- If payment fails, Shopper receives an error message and can re-attempt or choose another payment method.\n\nAs a shopper, I want to complete checkout using UPI payment, so that I can pay for my order using a convenient digital method.\nAcceptance Criteria:\n- Shopper can select \"UPI\" as a payment option.\n- Shopper is prompted to enter their UPI ID or scan a QR code.\n- System initiates the UPI payment request.\n- Upon successful payment through UPI, Shopper receives an order confirmation.\n- If payment fails or times out, Shopper receives an error message and can re-attempt or choose another payment method.",
+          "tokenUsage": {
+            "cached": 1325,
+            "total": 1325,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 767,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0
+            }
+          },
+          "raw": {
+            "candidates": [
+              {
+                "content": {
+                  "parts": [
+                    {
+                      "text": "Here are the user stories based on the provided PRD:\n\nAs a shopper, I want to add items to my cart, so that I can purchase desired products.\nAcceptance Criteria:\n- Shopper can browse available products.\n- Shopper can select a product to add to the cart.\n- Shopper can specify the quantity of a product to add.\n- Shopper can view the contents of their shopping cart.\n- Shopper can remove an item from their cart.\n- Shopper can update the quantity of an item in their cart.\n\nAs a shopper, I want to apply discount coupons, so that I can save money on my purchase.\nAcceptance Criteria:\n- Shopper can enter a coupon code in the cart or checkout page.\n- System validates the entered coupon code.\n- If the coupon is valid, the discounted price is reflected in the cart total.\n- Shopper can see the original total, the discount amount, and the new total.\n- If the coupon is invalid or expired, an error message is displayed.\n- Shopper can remove an applied coupon.\n\nAs a shopper, I want to complete checkout using a credit card, so that I can pay for my order.\nAcceptance Criteria:\n- Shopper can select \"Credit Card\" as a payment option.\n- Shopper is prompted to enter their credit card details (card number, expiry date, CVV, cardholder name).\n- System validates the format of the entered credit card details.\n- System processes the credit card payment.\n- Upon successful payment, Shopper receives an order confirmation.\n- If payment fails, Shopper receives an error message and can re-attempt or choose another payment method.\n\nAs a shopper, I want to complete checkout using UPI payment, so that I can pay for my order using a convenient digital method.\nAcceptance Criteria:\n- Shopper can select \"UPI\" as a payment option.\n- Shopper is prompted to enter their UPI ID or scan a QR code.\n- System initiates the UPI payment request.\n- Upon successful payment through UPI, Shopper receives an order confirmation.\n- If payment fails or times out, Shopper receives an error message and can re-attempt or choose another payment method."
+                    }
+                  ],
+                  "role": "model"
+                },
+                "finishReason": "STOP",
+                "index": 0
+              }
+            ],
+            "usageMetadata": {
+              "promptTokenCount": 85,
+              "candidatesTokenCount": 473,
+              "totalTokenCount": 1325,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 85
+                }
+              ],
+              "thoughtsTokenCount": 767,
+              "serviceTier": "standard"
+            },
+            "modelVersion": "gemini-2.5-flash",
+            "responseId": "aRwxatLbMue7juMP_Y6FqAI"
+          },
+          "cached": true,
+          "metadata": {}
+        },
+        "score": 0.6666666666666666,
+        "success": false,
+        "testCase": {
+          "description": "E-Commerce Checkout - Weighted Score Eval",
+          "vars": {
+            "prd": "Users should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "javascript",
+              "value": "file://evaluators/weighted_scorer.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 1,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 1325,
+          "total": 1325,
+          "numRequests": 0,
+          "completionDetails": {
+            "reasoning": 767,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Users should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n"
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "error": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+        "gradingResult": {
+          "pass": false,
+          "score": 0.6666666666666666,
+          "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Error running Python script: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\nStack Trace: Error: AttributeError: module 'weighted_scorer' has no attribute 'get_assert'\n    at PythonShell.parseError (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:303:21)\n    at terminateIfNeeded (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:193:32)\n    at ChildProcess.<anonymous> (C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\node_modules\\python-shell\\index.js:185:13)\n    at ChildProcess.emit (node:events:509:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:295:12)\r\n    --Python Traceback: --\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 40, in <module>\r\n      result = call_method(script_path, method_name, *data)\r\n    File \"C:\\Users\\Mrinalee Diwale\\AppData\\Roaming\\npm\\node_modules\\promptfoo\\dist\\src\\python\\wrapper.py\", line 25, in call_method\r\n      method_to_call = getattr(script_module, method_name)",
+              "assertion": {
+                "type": "javascript",
+                "value": "file://evaluators/weighted_scorer.py"
+              }
+            }
+          ]
+        },
+        "id": "1becbb90-ff5e-40da-8cc7-ba834fdc7374",
+        "latencyMs": 9,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\nUsers should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n- Do NOT use bold or markdown formatting\n",
+          "label": "User Story Prompt V2",
+          "config": {}
+        },
+        "promptId": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "promptIdx": 5,
+        "provider": {
+          "id": "google:gemini-2.5-flash",
+          "label": "Gemini 2.5 Flash"
+        },
+        "response": {
+          "output": "As a shopper, I want to add items to my shopping cart, so that I can purchase them later.\nAcceptance Criteria:\n- User can select an item from a product page.\n- User can specify the quantity of an item to add.\n- The selected item and quantity are accurately reflected in the shopping cart.\n- User can view the subtotal price of all items currently in the cart.\n- User receives a confirmation message after an item has been successfully added to the cart.\n\nGiven/When/Then scenarios:\nGiven a user is viewing a product page with an item available\nWhen the user clicks \"Add to Cart\" for a specific product with a quantity of 1\nThen the product is added to the user's shopping cart, and the cart subtotal updates.\n\nGiven a user has an item in their cart\nWhen the user adds the same item again from the product page\nThen the quantity of that item in the cart increases by one, and the cart subtotal updates accordingly.\n\nAs a shopper, I want to apply a discount coupon to my cart, so that I can reduce the total cost of my purchase.\nAcceptance Criteria:\n- User can enter a coupon code into a designated input field on the cart or checkout page.\n- The system validates the entered coupon code.\n- If the coupon is valid, its discount is applied to the cart total.\n- The displayed cart total reflects the discounted price.\n- User receives clear feedback indicating whether the coupon was successfully applied or if it was invalid.\n- Only one coupon can be active and applied to a single order at any given time.\n\nGiven/When/Then scenarios:\nGiven a user has items in their cart and a valid coupon code \"SAVE10\" exists\nWhen the user enters \"SAVE10\" into the coupon field and clicks \"Apply\"\nThen the cart total is updated to reflect the discount, and a success message is displayed.\n\nGiven a user has items in their cart and an invalid coupon code \"EXPIRED\"\nWhen the user enters \"EXPIRED\" into the coupon field and clicks \"Apply\"\nThen an error message is displayed indicating the coupon is invalid, and the cart total remains unchanged.\n\nAs a shopper, I want to proceed to checkout from my cart, so that I can review my order and select a payment method.\nAcceptance Criteria:\n- User can initiate the checkout process from the shopping cart page.\n- The checkout summary page displays all items, their quantities, and individual prices.\n- Any applied discounts are clearly shown on the checkout summary page.\n- The final total amount, including all discounts, is displayed on the checkout summary page.\n- User is presented with options to select a payment method.\n\nGiven/When/Then scenarios:\nGiven a user has items in their cart and has applied a valid discount\nWhen the user clicks \"Proceed to Checkout\"\nThen the user is navigated to an order summary page showing all order details and available payment methods.\n\nAs a shopper, I want to pay for my order using a credit card, so that I can complete my purchase conveniently.\nAcceptance Criteria:\n- User can select \"Credit Card\" as a payment option during checkout.\n- User is prompted to enter standard credit card details (card number, expiry date, CVV).\n- The system performs real-time validation on the entered credit card details.\n- Upon successful processing of the payment, the order is confirmed.\n- User receives clear feedback regarding the success or failure of the credit card transaction.\n\nGiven/When/Then scenarios:\nGiven a user is on the checkout payment page and has selected \"Credit Card\"\nWhen the user enters valid credit card details and clicks \"Pay Now\"\nThen the payment is processed successfully, and the user is redirected to an order confirmation page.\n\nGiven a user is on the checkout payment page and has selected \"Credit Card\"\nWhen the user enters invalid credit card details (e.g., incorrect CVV, expired card) and clicks \"Pay Now\"\nThen an error message is displayed indicating the payment failed, and the user can re-enter details or choose another method.\n\nAs a shopper, I want to pay for my order using UPI, so that I can complete my purchase using a mobile payment method.\nAcceptance Criteria:\n- User can select \"UPI\" as a payment option during checkout.\n- User is prompted to enter their UPI ID.\n- The system initiates a payment request to the user's UPI application.\n- The order is confirmed upon successful authorization and completion of the payment from the user's UPI application.\n- User receives clear feedback regarding the success or failure of the UPI transaction.\n\nGiven/When/Then scenarios:\nGiven a user is on the checkout payment page and has selected \"UPI\"\nWhen the user enters a valid UPI ID and clicks \"Pay Now\"\nThen a UPI payment request is initiated to the user's registered UPI app, and the system waits for payment confirmation.\n\nGiven a user has initiated a UPI payment request\nWhen the user successfully completes the payment within their UPI application\nThen the order is confirmed, and the user is redirected to an order confirmation page.\n\nGiven a user has initiated a UPI payment request\nWhen the user declines the payment in their UPI app or the payment times out\nThen an error message is displayed indicating the payment failed, and the user can try again or choose another payment method.",
+          "tokenUsage": {
+            "cached": 2838,
+            "total": 2838,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 1606,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0
+            }
+          },
+          "raw": {
+            "candidates": [
+              {
+                "content": {
+                  "parts": [
+                    {
+                      "text": "As a shopper, I want to add items to my shopping cart, so that I can purchase them later.\nAcceptance Criteria:\n- User can select an item from a product page.\n- User can specify the quantity of an item to add.\n- The selected item and quantity are accurately reflected in the shopping cart.\n- User can view the subtotal price of all items currently in the cart.\n- User receives a confirmation message after an item has been successfully added to the cart.\n\nGiven/When/Then scenarios:\nGiven a user is viewing a product page with an item available\nWhen the user clicks \"Add to Cart\" for a specific product with a quantity of 1\nThen the product is added to the user's shopping cart, and the cart subtotal updates.\n\nGiven a user has an item in their cart\nWhen the user adds the same item again from the product page\nThen the quantity of that item in the cart increases by one, and the cart subtotal updates accordingly.\n\nAs a shopper, I want to apply a discount coupon to my cart, so that I can reduce the total cost of my purchase.\nAcceptance Criteria:\n- User can enter a coupon code into a designated input field on the cart or checkout page.\n- The system validates the entered coupon code.\n- If the coupon is valid, its discount is applied to the cart total.\n- The displayed cart total reflects the discounted price.\n- User receives clear feedback indicating whether the coupon was successfully applied or if it was invalid.\n- Only one coupon can be active and applied to a single order at any given time.\n\nGiven/When/Then scenarios:\nGiven a user has items in their cart and a valid coupon code \"SAVE10\" exists\nWhen the user enters \"SAVE10\" into the coupon field and clicks \"Apply\"\nThen the cart total is updated to reflect the discount, and a success message is displayed.\n\nGiven a user has items in their cart and an invalid coupon code \"EXPIRED\"\nWhen the user enters \"EXPIRED\" into the coupon field and clicks \"Apply\"\nThen an error message is displayed indicating the coupon is invalid, and the cart total remains unchanged.\n\nAs a shopper, I want to proceed to checkout from my cart, so that I can review my order and select a payment method.\nAcceptance Criteria:\n- User can initiate the checkout process from the shopping cart page.\n- The checkout summary page displays all items, their quantities, and individual prices.\n- Any applied discounts are clearly shown on the checkout summary page.\n- The final total amount, including all discounts, is displayed on the checkout summary page.\n- User is presented with options to select a payment method.\n\nGiven/When/Then scenarios:\nGiven a user has items in their cart and has applied a valid discount\nWhen the user clicks \"Proceed to Checkout\"\nThen the user is navigated to an order summary page showing all order details and available payment methods.\n\nAs a shopper, I want to pay for my order using a credit card, so that I can complete my purchase conveniently.\nAcceptance Criteria:\n- User can select \"Credit Card\" as a payment option during checkout.\n- User is prompted to enter standard credit card details (card number, expiry date, CVV).\n- The system performs real-time validation on the entered credit card details.\n- Upon successful processing of the payment, the order is confirmed.\n- User receives clear feedback regarding the success or failure of the credit card transaction.\n\nGiven/When/Then scenarios:\nGiven a user is on the checkout payment page and has selected \"Credit Card\"\nWhen the user enters valid credit card details and clicks \"Pay Now\"\nThen the payment is processed successfully, and the user is redirected to an order confirmation page.\n\nGiven a user is on the checkout payment page and has selected \"Credit Card\"\nWhen the user enters invalid credit card details (e.g., incorrect CVV, expired card) and clicks \"Pay Now\"\nThen an error message is displayed indicating the payment failed, and the user can re-enter details or choose another method.\n\nAs a shopper, I want to pay for my order using UPI, so that I can complete my purchase using a mobile payment method.\nAcceptance Criteria:\n- User can select \"UPI\" as a payment option during checkout.\n- User is prompted to enter their UPI ID.\n- The system initiates a payment request to the user's UPI application.\n- The order is confirmed upon successful authorization and completion of the payment from the user's UPI application.\n- User receives clear feedback regarding the success or failure of the UPI transaction.\n\nGiven/When/Then scenarios:\nGiven a user is on the checkout payment page and has selected \"UPI\"\nWhen the user enters a valid UPI ID and clicks \"Pay Now\"\nThen a UPI payment request is initiated to the user's registered UPI app, and the system waits for payment confirmation.\n\nGiven a user has initiated a UPI payment request\nWhen the user successfully completes the payment within their UPI application\nThen the order is confirmed, and the user is redirected to an order confirmation page.\n\nGiven a user has initiated a UPI payment request\nWhen the user declines the payment in their UPI app or the payment times out\nThen an error message is displayed indicating the payment failed, and the user can try again or choose another payment method."
+                    }
+                  ],
+                  "role": "model"
+                },
+                "finishReason": "STOP",
+                "index": 0
+              }
+            ],
+            "usageMetadata": {
+              "promptTokenCount": 99,
+              "candidatesTokenCount": 1133,
+              "totalTokenCount": 2838,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 99
+                }
+              ],
+              "thoughtsTokenCount": 1606,
+              "serviceTier": "standard"
+            },
+            "modelVersion": "gemini-2.5-flash",
+            "responseId": "cBwxavadMIWqjuMPooWbgA4"
+          },
+          "cached": true,
+          "metadata": {}
+        },
+        "score": 0.6666666666666666,
+        "success": false,
+        "testCase": {
+          "description": "E-Commerce Checkout - Weighted Score Eval",
+          "vars": {
+            "prd": "Users should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "javascript",
+              "value": "file://evaluators/weighted_scorer.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 1,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 2838,
+          "total": 2838,
+          "numRequests": 0,
+          "completionDetails": {
+            "reasoning": 1606,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Users should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n"
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      }
+    ],
+    "stats": {
+      "successes": 0,
+      "failures": 12,
+      "errors": 0,
+      "tokenUsage": {
+        "prompt": 0,
+        "completion": 0,
+        "cached": 12563,
+        "total": 12563,
+        "numRequests": 8,
+        "completionDetails": {
+          "reasoning": 4249,
+          "acceptedPrediction": 0,
+          "rejectedPrediction": 0,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0
+        },
+        "assertions": {
+          "total": 0,
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "numRequests": 0,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          }
+        }
+      },
+      "durationMs": 9074,
+      "evaluationDurationMs": 9074
+    }
+  },
+  "config": {
+    "tags": {},
+    "prompts": [
+      {
+        "id": "prompt-v1",
+        "label": "User Story Prompt V1",
+        "raw": "Generate user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nInclude:\n- User Story in plain text: \"As a <user>, I want <goal>, so that <reason>\"\n- Acceptance Criteria as bullet list\n- Do NOT use bold or markdown formatting\n"
+      },
+      {
+        "id": "prompt-v2",
+        "label": "User Story Prompt V2",
+        "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n- Do NOT use bold or markdown formatting\n"
+      }
+    ],
+    "providers": [
+      {
+        "id": "groq:llama-3.3-70b-versatile",
+        "label": "Groq Llama 3.3 70B"
+      },
+      {
+        "id": "groq:llama-3.1-8b-instant",
+        "label": "Groq Llama 3.1 8B Fast"
+      },
+      {
+        "id": "google:gemini-2.5-flash",
+        "label": "Gemini 2.5 Flash"
+      }
+    ],
+    "tests": [
+      {
+        "description": "Loyalty Program - Weighted Score Eval",
+        "vars": {
+          "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+        },
+        "assert": [
+          {
+            "type": "contains",
+            "value": "As a"
+          },
+          {
+            "type": "contains",
+            "value": "Acceptance Criteria"
+          },
+          {
+            "type": "javascript",
+            "value": "file://evaluators/weighted_scorer.py"
+          }
+        ]
+      },
+      {
+        "description": "E-Commerce Checkout - Weighted Score Eval",
+        "vars": {
+          "prd": "Users should be able to add items to cart,\napply discount coupons, and complete checkout\nusing credit card or UPI payment.\n"
+        },
+        "assert": [
+          {
+            "type": "contains",
+            "value": "As a"
+          },
+          {
+            "type": "contains",
+            "value": "Acceptance Criteria"
+          },
+          {
+            "type": "javascript",
+            "value": "file://evaluators/weighted_scorer.py"
+          }
+        ]
+      }
+    ],
+    "env": {},
+    "outputPath": [
+      "result.json"
+    ],
+    "extensions": [],
+    "metadata": {},
+    "evaluateOptions": {}
+  },
+  "shareableUrl": null,
+  "metadata": {
+    "promptfooVersion": "0.121.15",
+    "nodeVersion": "v24.16.0",
+    "platform": "win32",
+    "arch": "x64",
+    "exportedAt": "2026-06-16T10:00:14.394Z",
+    "evaluationCreatedAt": "2026-06-16T10:00:05.097Z"
+  },
+  "vars": [
+    "prd"
+  ],
+  "runtimeOptions": {
+    "eventSource": "cli",
+    "showProgressBar": true,
+    "repeat": 1,
+    "maxConcurrency": 1,
+    "cache": true
+  }
+}

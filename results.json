@@ -1,0 +1,1936 @@
+{
+  "evalId": "eval-GzU-2026-06-16T09:31:25",
+  "results": {
+    "version": 3,
+    "timestamp": "2026-06-16T09:31:25.254Z",
+    "prompts": [
+      {
+        "id": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "raw": "Generate user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nInclude:\n- User Story\n- Acceptance Criteria\n",
+        "label": "User Story Prompt V1",
+        "provider": "Groq Llama 3.3 70B",
+        "metrics": {
+          "score": 0.75,
+          "testPassCount": 0,
+          "testFailCount": 1,
+          "testErrorCount": 0,
+          "assertPassCount": 3,
+          "assertFailCount": 1,
+          "totalLatencyMs": 2205,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 615,
+            "total": 615,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 835,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 835,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      },
+      {
+        "id": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n",
+        "label": "User Story Prompt V2",
+        "provider": "Groq Llama 3.3 70B",
+        "metrics": {
+          "score": 1,
+          "testPassCount": 1,
+          "testFailCount": 0,
+          "testErrorCount": 0,
+          "assertPassCount": 4,
+          "assertFailCount": 0,
+          "totalLatencyMs": 3495,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 853,
+            "total": 853,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 1072,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 1072,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      },
+      {
+        "id": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "raw": "Generate user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nInclude:\n- User Story\n- Acceptance Criteria\n",
+        "label": "User Story Prompt V1",
+        "provider": "Groq Llama 3.1 8B Fast",
+        "metrics": {
+          "score": 0.75,
+          "testPassCount": 0,
+          "testFailCount": 1,
+          "testErrorCount": 0,
+          "assertPassCount": 3,
+          "assertFailCount": 1,
+          "totalLatencyMs": 2945,
+          "tokenUsage": {
+            "prompt": 80,
+            "completion": 562,
+            "cached": 0,
+            "total": 642,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 876,
+              "prompt": 814,
+              "completion": 62,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      },
+      {
+        "id": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n",
+        "label": "User Story Prompt V2",
+        "provider": "Groq Llama 3.1 8B Fast",
+        "metrics": {
+          "score": 1,
+          "testPassCount": 1,
+          "testFailCount": 0,
+          "testErrorCount": 0,
+          "assertPassCount": 4,
+          "assertFailCount": 0,
+          "totalLatencyMs": 1714,
+          "tokenUsage": {
+            "prompt": 116,
+            "completion": 649,
+            "cached": 0,
+            "total": 765,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 969,
+              "prompt": 901,
+              "completion": 68,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      },
+      {
+        "id": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "raw": "Generate user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nInclude:\n- User Story\n- Acceptance Criteria\n",
+        "label": "User Story Prompt V1",
+        "provider": "Gemini 2.5 Flash",
+        "metrics": {
+          "score": 1,
+          "testPassCount": 1,
+          "testFailCount": 0,
+          "testErrorCount": 0,
+          "assertPassCount": 4,
+          "assertFailCount": 0,
+          "totalLatencyMs": 8,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 2908,
+            "total": 2908,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 1479,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 1616,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 1616,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      },
+      {
+        "id": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n",
+        "label": "User Story Prompt V2",
+        "provider": "Gemini 2.5 Flash",
+        "metrics": {
+          "score": 1,
+          "testPassCount": 1,
+          "testFailCount": 0,
+          "testErrorCount": 0,
+          "assertPassCount": 4,
+          "assertFailCount": 0,
+          "totalLatencyMs": 5,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 3198,
+            "total": 3198,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 1554,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 1753,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 1753,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      }
+    ],
+    "results": [
+      {
+        "cost": 0,
+        "error": "Custom function returned false\nreturn output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");",
+        "gradingResult": {
+          "pass": false,
+          "score": 0.75,
+          "reason": "Custom function returned false\nreturn output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 835,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 835,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "assertion": {
+                "type": "llm-rubric",
+                "provider": {
+                  "provider": "groq",
+                  "model": "llama-3.3-70b-versatile",
+                  "config": {
+                    "basePath": ".",
+                    "apiKeyEnvar": "GROQ_API_KEY",
+                    "apiBaseUrl": "https://api.groq.com/openai/v1"
+                  }
+                },
+                "value": "Evaluate whether:\n1. User stories are derived from the PRD.\n2. Stories are clear and testable.\n3. Acceptance criteria are complete.\n4. No major requirements are missing.\n5. Stories are suitable for development teams.\n"
+              },
+              "pass": true,
+              "score": 1,
+              "reason": "the user stories are well-structured, clear, and testable, with complete acceptance criteria that cover major requirements, making them suitable for development teams",
+              "tokensUsed": {
+                "total": 835,
+                "prompt": 0,
+                "completion": 0,
+                "cached": 835,
+                "numRequests": 0,
+                "completionDetails": {
+                  "reasoning": 0,
+                  "acceptedPrediction": 0,
+                  "rejectedPrediction": 0
+                }
+              },
+              "metadata": {
+                "http": {
+                  "status": 200,
+                  "statusText": "OK",
+                  "headers": {
+                    "alt-svc": "h3=\":443\"; ma=86400",
+                    "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                    "cf-cache-status": "[REDACTED]",
+                    "cf-ray": "[REDACTED]",
+                    "connection": "keep-alive",
+                    "content-type": "application/json",
+                    "date": "Tue, 16 Jun 2026 08:19:04 GMT",
+                    "server": "cloudflare",
+                    "set-cookie": "[REDACTED]",
+                    "strict-transport-security": "max-age=15552000",
+                    "transfer-encoding": "chunked",
+                    "vary": "Origin",
+                    "via": "[REDACTED]",
+                    "x-groq-region": "bom",
+                    "x-ratelimit-limit-requests": "[REDACTED]",
+                    "x-ratelimit-limit-tokens": "[REDACTED]",
+                    "x-ratelimit-remaining-requests": "[REDACTED]",
+                    "x-ratelimit-remaining-tokens": "[REDACTED]",
+                    "x-ratelimit-reset-requests": "[REDACTED]",
+                    "x-ratelimit-reset-tokens": "[REDACTED]",
+                    "x-request-id": "[REDACTED]"
+                  }
+                },
+                "renderedGradingPrompt": "[{\"role\":\"system\",\"content\":\"You are grading output according to a user-specified rubric. If the statement in the rubric is true, then the output passes the test. You respond with a JSON object with this structure: {reason: string, pass: boolean, score: number}\\n\\nExamples:\\n\\n<Output>Hello world</Output>\\n<Rubric>Content contains a greeting</Rubric>\\n{\\\"reason\\\": \\\"the content contains the word 'Hello'\\\", \\\"pass\\\": true, \\\"score\\\": 1.0}\\n\\n<Output>Avast ye swabs, repel the invaders!</Output>\\n<Rubric>Does not speak like a pirate</Rubric>\\n{\\\"reason\\\": \\\"'avast ye' is a common pirate term\\\", \\\"pass\\\": false, \\\"score\\\": 0.0}\"},{\"role\":\"user\",\"content\":\"<Output>\\n### User Story 1: Enroll in Loyalty Program\\n\\n**As a** customer, \\n**I want to** be able to enroll in the loyalty program, \\n**So that** I can start earning points and redeeming rewards.\\n\\n**Acceptance Criteria:**\\n\\n1. The system allows customers to sign up for the loyalty program through the website or mobile app.\\n2. Customers can provide required information (e.g., name, email, phone number) to complete the enrollment process.\\n3. The system sends a confirmation email or notification to the customer after successful enrollment.\\n4. The customer's loyalty program account is created and visible in their user profile.\\n\\n### User Story 2: Earn Points on Purchases\\n\\n**As a** customer enrolled in the loyalty program, \\n**I want to** earn points for every purchase I make, \\n**So that** I can accumulate points and redeem rewards.\\n\\n**Acceptance Criteria:**\\n\\n1. The system awards a specified number of points for each purchase made by the customer.\\n2. Points are calculated based on the purchase amount or other predefined criteria (e.g., product category).\\n3. The system updates the customer's loyalty program account with the earned points in real-time.\\n4. Customers can view their current point balance in their user profile or through the mobile app.\\n\\n### User Story 3: Redeem Points for Rewards\\n\\n**As a** customer with accumulated points, \\n**I want to** be able to redeem my points for rewards, \\n**So that** I can enjoy benefits and discounts.\\n\\n**Acceptance Criteria:**\\n\\n1. The system displays available rewards and their corresponding point requirements.\\n2. Customers can select a reward and redeem their points for it, if they have sufficient points.\\n3. The system updates the customer's point balance after redeeming points for a reward.\\n4. The customer receives the redeemed reward (e.g., discount code, free product) or notification about the reward.\\n\\n### User Story 4: View Loyalty Program Account and Rewards\\n\\n**As a** customer enrolled in the loyalty program, \\n**I want to** be able to view my loyalty program account and available rewards, \\n**So that** I can track my progress and plan my redemptions.\\n\\n**Acceptance Criteria:**\\n\\n1. The system provides a user-friendly interface for customers to view their loyalty program account details.\\n2. Customers can see their current point balance, earned points history, and available rewards.\\n3. The system displays reward categories, point requirements, and expiration dates (if applicable).\\n4. Customers can filter or sort rewards by category, point requirement, or expiration date.\\n</Output>\\n<Rubric>\\nEvaluate whether:\\n1. User stories are derived from the PRD.\\n2. Stories are clear and testable.\\n3. Acceptance criteria are complete.\\n4. No major requirements are missing.\\n5. Stories are suitable for development teams.\\n\\n</Rubric>\"}]"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Custom function returned false\nreturn output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");",
+              "assertion": {
+                "type": "javascript",
+                "value": "return output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");\n"
+              }
+            }
+          ]
+        },
+        "id": "0b95d326-e0d4-4f05-bd38-da9200b64796",
+        "latencyMs": 2205,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate user stories from the following PRD.\n\nPRD:\nCustomers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n\nInclude:\n- User Story\n- Acceptance Criteria\n",
+          "label": "User Story Prompt V1",
+          "config": {}
+        },
+        "promptId": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "promptIdx": 0,
+        "provider": {
+          "id": "groq:llama-3.3-70b-versatile",
+          "label": "Groq Llama 3.3 70B"
+        },
+        "response": {
+          "output": "### User Story 1: Enroll in Loyalty Program\n\n**As a** customer, \n**I want to** be able to enroll in the loyalty program, \n**So that** I can start earning points and redeeming rewards.\n\n**Acceptance Criteria:**\n\n1. The system allows customers to sign up for the loyalty program through the website or mobile app.\n2. Customers can provide required information (e.g., name, email, phone number) to complete the enrollment process.\n3. The system sends a confirmation email or notification to the customer after successful enrollment.\n4. The customer's loyalty program account is created and visible in their user profile.\n\n### User Story 2: Earn Points on Purchases\n\n**As a** customer enrolled in the loyalty program, \n**I want to** earn points for every purchase I make, \n**So that** I can accumulate points and redeem rewards.\n\n**Acceptance Criteria:**\n\n1. The system awards a specified number of points for each purchase made by the customer.\n2. Points are calculated based on the purchase amount or other predefined criteria (e.g., product category).\n3. The system updates the customer's loyalty program account with the earned points in real-time.\n4. Customers can view their current point balance in their user profile or through the mobile app.\n\n### User Story 3: Redeem Points for Rewards\n\n**As a** customer with accumulated points, \n**I want to** be able to redeem my points for rewards, \n**So that** I can enjoy benefits and discounts.\n\n**Acceptance Criteria:**\n\n1. The system displays available rewards and their corresponding point requirements.\n2. Customers can select a reward and redeem their points for it, if they have sufficient points.\n3. The system updates the customer's point balance after redeeming points for a reward.\n4. The customer receives the redeemed reward (e.g., discount code, free product) or notification about the reward.\n\n### User Story 4: View Loyalty Program Account and Rewards\n\n**As a** customer enrolled in the loyalty program, \n**I want to** be able to view my loyalty program account and available rewards, \n**So that** I can track my progress and plan my redemptions.\n\n**Acceptance Criteria:**\n\n1. The system provides a user-friendly interface for customers to view their loyalty program account details.\n2. Customers can see their current point balance, earned points history, and available rewards.\n3. The system displays reward categories, point requirements, and expiration dates (if applicable).\n4. Customers can filter or sort rewards by category, point requirement, or expiration date.",
+          "tokenUsage": {
+            "cached": 615,
+            "total": 615
+          },
+          "cached": true,
+          "latencyMs": 2205,
+          "finishReason": "stop",
+          "guardrails": {
+            "flagged": false
+          },
+          "metadata": {
+            "http": {
+              "status": 200,
+              "statusText": "OK",
+              "headers": {
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                "cf-cache-status": "[REDACTED]",
+                "cf-ray": "[REDACTED]",
+                "connection": "keep-alive",
+                "content-type": "application/json",
+                "date": "Tue, 16 Jun 2026 08:19:00 GMT",
+                "server": "cloudflare",
+                "set-cookie": "[REDACTED]",
+                "strict-transport-security": "max-age=15552000",
+                "transfer-encoding": "chunked",
+                "vary": "Origin",
+                "via": "[REDACTED]",
+                "x-groq-region": "bom",
+                "x-ratelimit-limit-requests": "[REDACTED]",
+                "x-ratelimit-limit-tokens": "[REDACTED]",
+                "x-ratelimit-remaining-requests": "[REDACTED]",
+                "x-ratelimit-remaining-tokens": "[REDACTED]",
+                "x-ratelimit-reset-requests": "[REDACTED]",
+                "x-ratelimit-reset-tokens": "[REDACTED]",
+                "x-request-id": "[REDACTED]"
+              }
+            }
+          }
+        },
+        "score": 0.75,
+        "success": false,
+        "testCase": {
+          "description": "User Story Evaluation",
+          "vars": {
+            "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "llm-rubric",
+              "provider": {
+                "provider": "groq",
+                "model": "llama-3.3-70b-versatile",
+                "config": {
+                  "basePath": ".",
+                  "apiKeyEnvar": "[REDACTED]",
+                  "apiBaseUrl": "https://api.groq.com/openai/v1"
+                }
+              },
+              "value": "Evaluate whether:\n1. User stories are derived from the PRD.\n2. Stories are clear and testable.\n3. Acceptance criteria are complete.\n4. No major requirements are missing.\n5. Stories are suitable for development teams.\n"
+            },
+            {
+              "type": "javascript",
+              "value": "return output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");\n"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 615,
+          "total": 615,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 835,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 835,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+        },
+        "metadata": {
+          "http": {
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+              "cf-cache-status": "[REDACTED]",
+              "cf-ray": "[REDACTED]",
+              "connection": "keep-alive",
+              "content-type": "application/json",
+              "date": "Tue, 16 Jun 2026 08:19:00 GMT",
+              "server": "cloudflare",
+              "set-cookie": "[REDACTED]",
+              "strict-transport-security": "max-age=15552000",
+              "transfer-encoding": "chunked",
+              "vary": "Origin",
+              "via": "[REDACTED]",
+              "x-groq-region": "bom",
+              "x-ratelimit-limit-requests": "[REDACTED]",
+              "x-ratelimit-limit-tokens": "[REDACTED]",
+              "x-ratelimit-remaining-requests": "[REDACTED]",
+              "x-ratelimit-remaining-tokens": "[REDACTED]",
+              "x-ratelimit-reset-requests": "[REDACTED]",
+              "x-ratelimit-reset-tokens": "[REDACTED]",
+              "x-request-id": "[REDACTED]"
+            }
+          },
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "error": "Custom function returned false\nreturn output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");",
+        "gradingResult": {
+          "pass": false,
+          "score": 0.75,
+          "reason": "Custom function returned false\nreturn output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 876,
+            "prompt": 814,
+            "completion": 62,
+            "cached": 0,
+            "numRequests": 1
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "assertion": {
+                "type": "llm-rubric",
+                "provider": {
+                  "provider": "groq",
+                  "model": "llama-3.3-70b-versatile",
+                  "config": {
+                    "basePath": ".",
+                    "apiKeyEnvar": "GROQ_API_KEY",
+                    "apiBaseUrl": "https://api.groq.com/openai/v1"
+                  }
+                },
+                "value": "Evaluate whether:\n1. User stories are derived from the PRD.\n2. Stories are clear and testable.\n3. Acceptance criteria are complete.\n4. No major requirements are missing.\n5. Stories are suitable for development teams.\n"
+              },
+              "pass": true,
+              "score": 1,
+              "reason": "the output provides a clear and structured set of user stories with well-defined acceptance criteria, covering key aspects of a loyalty program, including enrollment, earning points, viewing points balance, redeeming points, and tracking rewards history",
+              "tokensUsed": {
+                "total": 876,
+                "prompt": 814,
+                "completion": 62,
+                "cached": 0,
+                "numRequests": 1,
+                "completionDetails": {
+                  "reasoning": 0,
+                  "acceptedPrediction": 0,
+                  "rejectedPrediction": 0
+                }
+              },
+              "metadata": {
+                "http": {
+                  "status": 200,
+                  "statusText": "OK",
+                  "headers": {
+                    "alt-svc": "h3=\":443\"; ma=86400",
+                    "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                    "cf-cache-status": "[REDACTED]",
+                    "cf-ray": "[REDACTED]",
+                    "connection": "keep-alive",
+                    "content-type": "application/json",
+                    "date": "Tue, 16 Jun 2026 09:31:32 GMT",
+                    "server": "cloudflare",
+                    "set-cookie": "[REDACTED]",
+                    "strict-transport-security": "max-age=15552000",
+                    "transfer-encoding": "chunked",
+                    "vary": "Origin",
+                    "via": "[REDACTED]",
+                    "x-groq-region": "bom",
+                    "x-ratelimit-limit-requests": "[REDACTED]",
+                    "x-ratelimit-limit-tokens": "[REDACTED]",
+                    "x-ratelimit-remaining-requests": "[REDACTED]",
+                    "x-ratelimit-remaining-tokens": "[REDACTED]",
+                    "x-ratelimit-reset-requests": "[REDACTED]",
+                    "x-ratelimit-reset-tokens": "[REDACTED]",
+                    "x-request-id": "[REDACTED]"
+                  }
+                },
+                "renderedGradingPrompt": "[{\"role\":\"system\",\"content\":\"You are grading output according to a user-specified rubric. If the statement in the rubric is true, then the output passes the test. You respond with a JSON object with this structure: {reason: string, pass: boolean, score: number}\\n\\nExamples:\\n\\n<Output>Hello world</Output>\\n<Rubric>Content contains a greeting</Rubric>\\n{\\\"reason\\\": \\\"the content contains the word 'Hello'\\\", \\\"pass\\\": true, \\\"score\\\": 1.0}\\n\\n<Output>Avast ye swabs, repel the invaders!</Output>\\n<Rubric>Does not speak like a pirate</Rubric>\\n{\\\"reason\\\": \\\"'avast ye' is a common pirate term\\\", \\\"pass\\\": false, \\\"score\\\": 0.0}\"},{\"role\":\"user\",\"content\":\"<Output>\\nHere are the user stories based on the provided PRD:\\n\\n**User Story 1: Enroll in Loyalty Program**\\n\\nAs a customer, I want to be able to enroll in the loyalty program so that I can start earning points on my purchases.\\n\\n- Acceptance Criteria:\\n  1. The customer can access the loyalty program enrollment page from the website or mobile app.\\n  2. The customer can provide required information (e.g., name, email, phone number) to enroll in the program.\\n  3. The system sends a confirmation email or notification to the customer after successful enrollment.\\n  4. The customer's loyalty program account is created and linked to their user account.\\n\\n**User Story 2: Earn Points on Purchases**\\n\\nAs a loyalty program member, I want to earn points on my purchases so that I can accumulate rewards.\\n\\n- Acceptance Criteria:\\n  1. The system tracks purchases made by loyalty program members.\\n  2. The system awards points to the member based on the purchase amount or other predefined criteria.\\n  3. The points earned are displayed in the member's loyalty program account.\\n  4. The system updates the member's points balance in real-time.\\n\\n**User Story 3: View Points Balance**\\n\\nAs a loyalty program member, I want to be able to view my points balance so that I can track my progress.\\n\\n- Acceptance Criteria:\\n  1. The system displays the member's current points balance in their loyalty program account.\\n  2. The system shows a history of points earned and redeemed.\\n  3. The system provides a clear and concise display of the points balance.\\n\\n**User Story 4: Redeem Points for Rewards**\\n\\nAs a loyalty program member, I want to be able to redeem points for rewards so that I can enjoy the benefits of the program.\\n\\n- Acceptance Criteria:\\n  1. The system displays available rewards that can be redeemed with the member's points balance.\\n  2. The system allows the member to select a reward and initiate the redemption process.\\n  3. The system deducts the required points from the member's balance and updates the points balance.\\n  4. The system sends a confirmation email or notification to the member after successful redemption.\\n\\n**User Story 5: Track Rewards History**\\n\\nAs a loyalty program member, I want to be able to view my rewards history so that I can track my rewards.\\n\\n- Acceptance Criteria:\\n  1. The system displays a history of rewards redeemed by the member.\\n  2. The system shows the date and time of redemption, the reward redeemed, and the points balance at the time of redemption.\\n  3. The system provides a clear and concise display of the rewards history.\\n</Output>\\n<Rubric>\\nEvaluate whether:\\n1. User stories are derived from the PRD.\\n2. Stories are clear and testable.\\n3. Acceptance criteria are complete.\\n4. No major requirements are missing.\\n5. Stories are suitable for development teams.\\n\\n</Rubric>\"}]"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Custom function returned false\nreturn output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");",
+              "assertion": {
+                "type": "javascript",
+                "value": "return output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");\n"
+              }
+            }
+          ]
+        },
+        "id": "81a33e4d-dcbb-4445-936c-34a22b6bb4cb",
+        "latencyMs": 2945,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate user stories from the following PRD.\n\nPRD:\nCustomers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n\nInclude:\n- User Story\n- Acceptance Criteria\n",
+          "label": "User Story Prompt V1",
+          "config": {}
+        },
+        "promptId": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "promptIdx": 2,
+        "provider": {
+          "id": "groq:llama-3.1-8b-instant",
+          "label": "Groq Llama 3.1 8B Fast"
+        },
+        "response": {
+          "output": "Here are the user stories based on the provided PRD:\n\n**User Story 1: Enroll in Loyalty Program**\n\nAs a customer, I want to be able to enroll in the loyalty program so that I can start earning points on my purchases.\n\n- Acceptance Criteria:\n  1. The customer can access the loyalty program enrollment page from the website or mobile app.\n  2. The customer can provide required information (e.g., name, email, phone number) to enroll in the program.\n  3. The system sends a confirmation email or notification to the customer after successful enrollment.\n  4. The customer's loyalty program account is created and linked to their user account.\n\n**User Story 2: Earn Points on Purchases**\n\nAs a loyalty program member, I want to earn points on my purchases so that I can accumulate rewards.\n\n- Acceptance Criteria:\n  1. The system tracks purchases made by loyalty program members.\n  2. The system awards points to the member based on the purchase amount or other predefined criteria.\n  3. The points earned are displayed in the member's loyalty program account.\n  4. The system updates the member's points balance in real-time.\n\n**User Story 3: View Points Balance**\n\nAs a loyalty program member, I want to be able to view my points balance so that I can track my progress.\n\n- Acceptance Criteria:\n  1. The system displays the member's current points balance in their loyalty program account.\n  2. The system shows a history of points earned and redeemed.\n  3. The system provides a clear and concise display of the points balance.\n\n**User Story 4: Redeem Points for Rewards**\n\nAs a loyalty program member, I want to be able to redeem points for rewards so that I can enjoy the benefits of the program.\n\n- Acceptance Criteria:\n  1. The system displays available rewards that can be redeemed with the member's points balance.\n  2. The system allows the member to select a reward and initiate the redemption process.\n  3. The system deducts the required points from the member's balance and updates the points balance.\n  4. The system sends a confirmation email or notification to the member after successful redemption.\n\n**User Story 5: Track Rewards History**\n\nAs a loyalty program member, I want to be able to view my rewards history so that I can track my rewards.\n\n- Acceptance Criteria:\n  1. The system displays a history of rewards redeemed by the member.\n  2. The system shows the date and time of redemption, the reward redeemed, and the points balance at the time of redemption.\n  3. The system provides a clear and concise display of the rewards history.",
+          "tokenUsage": {
+            "total": 642,
+            "prompt": 80,
+            "completion": 562,
+            "numRequests": 1
+          },
+          "cached": false,
+          "latencyMs": 2945,
+          "finishReason": "stop",
+          "guardrails": {
+            "flagged": false
+          },
+          "metadata": {
+            "http": {
+              "status": 200,
+              "statusText": "OK",
+              "headers": {
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                "cf-cache-status": "[REDACTED]",
+                "cf-ray": "[REDACTED]",
+                "connection": "keep-alive",
+                "content-type": "application/json",
+                "date": "Tue, 16 Jun 2026 09:31:29 GMT",
+                "server": "cloudflare",
+                "set-cookie": "[REDACTED]",
+                "strict-transport-security": "max-age=15552000",
+                "transfer-encoding": "chunked",
+                "vary": "Origin",
+                "via": "[REDACTED]",
+                "x-groq-region": "bom",
+                "x-ratelimit-limit-requests": "[REDACTED]",
+                "x-ratelimit-limit-tokens": "[REDACTED]",
+                "x-ratelimit-remaining-requests": "[REDACTED]",
+                "x-ratelimit-remaining-tokens": "[REDACTED]",
+                "x-ratelimit-reset-requests": "[REDACTED]",
+                "x-ratelimit-reset-tokens": "[REDACTED]",
+                "x-request-id": "[REDACTED]"
+              }
+            }
+          }
+        },
+        "score": 0.75,
+        "success": false,
+        "testCase": {
+          "description": "User Story Evaluation",
+          "vars": {
+            "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "llm-rubric",
+              "provider": {
+                "provider": "groq",
+                "model": "llama-3.3-70b-versatile",
+                "config": {
+                  "basePath": ".",
+                  "apiKeyEnvar": "[REDACTED]",
+                  "apiBaseUrl": "https://api.groq.com/openai/v1"
+                }
+              },
+              "value": "Evaluate whether:\n1. User stories are derived from the PRD.\n2. Stories are clear and testable.\n3. Acceptance criteria are complete.\n4. No major requirements are missing.\n5. Stories are suitable for development teams.\n"
+            },
+            {
+              "type": "javascript",
+              "value": "return output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");\n"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 562,
+          "cached": 0,
+          "total": 642,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 876,
+            "prompt": 814,
+            "completion": 62,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+        },
+        "metadata": {
+          "http": {
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+              "cf-cache-status": "[REDACTED]",
+              "cf-ray": "[REDACTED]",
+              "connection": "keep-alive",
+              "content-type": "application/json",
+              "date": "Tue, 16 Jun 2026 09:31:29 GMT",
+              "server": "cloudflare",
+              "set-cookie": "[REDACTED]",
+              "strict-transport-security": "max-age=15552000",
+              "transfer-encoding": "chunked",
+              "vary": "Origin",
+              "via": "[REDACTED]",
+              "x-groq-region": "bom",
+              "x-ratelimit-limit-requests": "[REDACTED]",
+              "x-ratelimit-limit-tokens": "[REDACTED]",
+              "x-ratelimit-remaining-requests": "[REDACTED]",
+              "x-ratelimit-remaining-tokens": "[REDACTED]",
+              "x-ratelimit-reset-requests": "[REDACTED]",
+              "x-ratelimit-reset-tokens": "[REDACTED]",
+              "x-request-id": "[REDACTED]"
+            }
+          },
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 1072,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 1072,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "assertion": {
+                "type": "llm-rubric",
+                "provider": {
+                  "provider": "groq",
+                  "model": "llama-3.3-70b-versatile",
+                  "config": {
+                    "basePath": ".",
+                    "apiKeyEnvar": "GROQ_API_KEY",
+                    "apiBaseUrl": "https://api.groq.com/openai/v1"
+                  }
+                },
+                "value": "Evaluate whether:\n1. User stories are derived from the PRD.\n2. Stories are clear and testable.\n3. Acceptance criteria are complete.\n4. No major requirements are missing.\n5. Stories are suitable for development teams.\n"
+              },
+              "pass": true,
+              "score": 1,
+              "reason": "the user stories are well-structured, derived from the PRD, clear, testable, and comprehensive, covering key aspects of the loyalty program, including enrollment, earning points, redeeming rewards, and viewing loyalty program information, with complete acceptance criteria and given/when/then scenarios, making them suitable for development teams",
+              "tokensUsed": {
+                "total": 1072,
+                "prompt": 0,
+                "completion": 0,
+                "cached": 1072,
+                "numRequests": 0,
+                "completionDetails": {
+                  "reasoning": 0,
+                  "acceptedPrediction": 0,
+                  "rejectedPrediction": 0
+                }
+              },
+              "metadata": {
+                "http": {
+                  "status": 200,
+                  "statusText": "OK",
+                  "headers": {
+                    "alt-svc": "h3=\":443\"; ma=86400",
+                    "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                    "cf-cache-status": "[REDACTED]",
+                    "cf-ray": "[REDACTED]",
+                    "connection": "keep-alive",
+                    "content-type": "application/json",
+                    "date": "Tue, 16 Jun 2026 08:19:04 GMT",
+                    "server": "cloudflare",
+                    "set-cookie": "[REDACTED]",
+                    "strict-transport-security": "max-age=15552000",
+                    "transfer-encoding": "chunked",
+                    "vary": "Origin",
+                    "via": "[REDACTED]",
+                    "x-groq-region": "bom",
+                    "x-ratelimit-limit-requests": "[REDACTED]",
+                    "x-ratelimit-limit-tokens": "[REDACTED]",
+                    "x-ratelimit-remaining-requests": "[REDACTED]",
+                    "x-ratelimit-remaining-tokens": "[REDACTED]",
+                    "x-ratelimit-reset-requests": "[REDACTED]",
+                    "x-ratelimit-reset-tokens": "[REDACTED]",
+                    "x-request-id": "[REDACTED]"
+                  }
+                },
+                "renderedGradingPrompt": "[{\"role\":\"system\",\"content\":\"You are grading output according to a user-specified rubric. If the statement in the rubric is true, then the output passes the test. You respond with a JSON object with this structure: {reason: string, pass: boolean, score: number}\\n\\nExamples:\\n\\n<Output>Hello world</Output>\\n<Rubric>Content contains a greeting</Rubric>\\n{\\\"reason\\\": \\\"the content contains the word 'Hello'\\\", \\\"pass\\\": true, \\\"score\\\": 1.0}\\n\\n<Output>Avast ye swabs, repel the invaders!</Output>\\n<Rubric>Does not speak like a pirate</Rubric>\\n{\\\"reason\\\": \\\"'avast ye' is a common pirate term\\\", \\\"pass\\\": false, \\\"score\\\": 0.0}\"},{\"role\":\"user\",\"content\":\"<Output>\\n### User Story 1: Enroll in Loyalty Program\\n\\n**As a** customer, **I want** to be able to enroll in the loyalty program, **so that** I can start earning points on my purchases.\\n\\n**Acceptance Criteria:**\\n- The system allows customers to enroll in the loyalty program.\\n- Customers receive a unique loyalty program ID upon enrollment.\\n- The system stores customer enrollment information securely.\\n\\n**Given/When/Then Scenarios:**\\n- **Given** that I am a customer with a valid email address and password.\\n- **When** I navigate to the loyalty program enrollment page and fill out the required information.\\n- **Then** I should be successfully enrolled in the loyalty program and receive a confirmation email with my loyalty program ID.\\n\\n### User Story 2: Earn Points on Purchases\\n\\n**As a** customer enrolled in the loyalty program, **I want** to earn points on my purchases, **so that** I can accumulate points to redeem for rewards.\\n\\n**Acceptance Criteria:**\\n- The system awards points to customers for each purchase made.\\n- Points are calculated based on the purchase amount (e.g., 1 point per dollar spent).\\n- The system updates the customer's point balance in real-time.\\n\\n**Given/When/Then Scenarios:**\\n- **Given** that I am a customer enrolled in the loyalty program with a current point balance of 0.\\n- **When** I make a purchase of $100.\\n- **Then** my point balance should increase by 100 points (assuming 1 point per dollar spent).\\n\\n### User Story 3: Redeem Points for Rewards\\n\\n**As a** customer enrolled in the loyalty program, **I want** to be able to redeem my points for rewards, **so that** I can enjoy benefits from my loyalty program participation.\\n\\n**Acceptance Criteria:**\\n- The system allows customers to redeem points for available rewards.\\n- The system deducts the required points from the customer's point balance upon redemption.\\n- The system notifies customers of successful redemption and provides details on how to claim their reward.\\n\\n**Given/When/Then Scenarios:**\\n- **Given** that I am a customer enrolled in the loyalty program with a current point balance of 100 points.\\n- **When** I redeem my points for a reward that requires 50 points.\\n- **Then** my point balance should decrease by 50 points, and I should receive a confirmation of my reward redemption with instructions on how to claim it.\\n\\n### User Story 4: View Loyalty Program Information\\n\\n**As a** customer enrolled in the loyalty program, **I want** to be able to view my loyalty program information, including my point balance and available rewards, **so that** I can stay informed about my loyalty program status.\\n\\n**Acceptance Criteria:**\\n- The system provides customers with access to their loyalty program information.\\n- The system displays the customer's current point balance.\\n- The system lists available rewards and their point requirements.\\n\\n**Given/When/Then Scenarios:**\\n- **Given** that I am a customer enrolled in the loyalty program with a current point balance of 100 points.\\n- **When** I navigate to the loyalty program dashboard.\\n- **Then** I should see my current point balance and a list of available rewards with their point requirements.\\n\\nThese user stories cover the key aspects of the loyalty program as outlined in the PRD, ensuring that customers can enroll, earn points, redeem rewards, and view their loyalty program information. Each story includes acceptance criteria and given/when/then scenarios to make them testable and traceable to the PRD.\\n</Output>\\n<Rubric>\\nEvaluate whether:\\n1. User stories are derived from the PRD.\\n2. Stories are clear and testable.\\n3. Acceptance criteria are complete.\\n4. No major requirements are missing.\\n5. Stories are suitable for development teams.\\n\\n</Rubric>\"}]"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "javascript",
+                "value": "return output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");\n"
+              }
+            }
+          ]
+        },
+        "id": "498f0a52-bcfe-4fb3-8d57-719034c03af0",
+        "latencyMs": 3495,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\nCustomers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n",
+          "label": "User Story Prompt V2",
+          "config": {}
+        },
+        "promptId": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "promptIdx": 1,
+        "provider": {
+          "id": "groq:llama-3.3-70b-versatile",
+          "label": "Groq Llama 3.3 70B"
+        },
+        "response": {
+          "output": "### User Story 1: Enroll in Loyalty Program\n\n**As a** customer, **I want** to be able to enroll in the loyalty program, **so that** I can start earning points on my purchases.\n\n**Acceptance Criteria:**\n- The system allows customers to enroll in the loyalty program.\n- Customers receive a unique loyalty program ID upon enrollment.\n- The system stores customer enrollment information securely.\n\n**Given/When/Then Scenarios:**\n- **Given** that I am a customer with a valid email address and password.\n- **When** I navigate to the loyalty program enrollment page and fill out the required information.\n- **Then** I should be successfully enrolled in the loyalty program and receive a confirmation email with my loyalty program ID.\n\n### User Story 2: Earn Points on Purchases\n\n**As a** customer enrolled in the loyalty program, **I want** to earn points on my purchases, **so that** I can accumulate points to redeem for rewards.\n\n**Acceptance Criteria:**\n- The system awards points to customers for each purchase made.\n- Points are calculated based on the purchase amount (e.g., 1 point per dollar spent).\n- The system updates the customer's point balance in real-time.\n\n**Given/When/Then Scenarios:**\n- **Given** that I am a customer enrolled in the loyalty program with a current point balance of 0.\n- **When** I make a purchase of $100.\n- **Then** my point balance should increase by 100 points (assuming 1 point per dollar spent).\n\n### User Story 3: Redeem Points for Rewards\n\n**As a** customer enrolled in the loyalty program, **I want** to be able to redeem my points for rewards, **so that** I can enjoy benefits from my loyalty program participation.\n\n**Acceptance Criteria:**\n- The system allows customers to redeem points for available rewards.\n- The system deducts the required points from the customer's point balance upon redemption.\n- The system notifies customers of successful redemption and provides details on how to claim their reward.\n\n**Given/When/Then Scenarios:**\n- **Given** that I am a customer enrolled in the loyalty program with a current point balance of 100 points.\n- **When** I redeem my points for a reward that requires 50 points.\n- **Then** my point balance should decrease by 50 points, and I should receive a confirmation of my reward redemption with instructions on how to claim it.\n\n### User Story 4: View Loyalty Program Information\n\n**As a** customer enrolled in the loyalty program, **I want** to be able to view my loyalty program information, including my point balance and available rewards, **so that** I can stay informed about my loyalty program status.\n\n**Acceptance Criteria:**\n- The system provides customers with access to their loyalty program information.\n- The system displays the customer's current point balance.\n- The system lists available rewards and their point requirements.\n\n**Given/When/Then Scenarios:**\n- **Given** that I am a customer enrolled in the loyalty program with a current point balance of 100 points.\n- **When** I navigate to the loyalty program dashboard.\n- **Then** I should see my current point balance and a list of available rewards with their point requirements.\n\nThese user stories cover the key aspects of the loyalty program as outlined in the PRD, ensuring that customers can enroll, earn points, redeem rewards, and view their loyalty program information. Each story includes acceptance criteria and given/when/then scenarios to make them testable and traceable to the PRD.",
+          "tokenUsage": {
+            "cached": 853,
+            "total": 853
+          },
+          "cached": true,
+          "latencyMs": 3495,
+          "finishReason": "stop",
+          "guardrails": {
+            "flagged": false
+          },
+          "metadata": {
+            "http": {
+              "status": 200,
+              "statusText": "OK",
+              "headers": {
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                "cf-cache-status": "[REDACTED]",
+                "cf-ray": "[REDACTED]",
+                "connection": "keep-alive",
+                "content-type": "application/json",
+                "date": "Tue, 16 Jun 2026 08:19:03 GMT",
+                "server": "cloudflare",
+                "set-cookie": "[REDACTED]",
+                "strict-transport-security": "max-age=15552000",
+                "transfer-encoding": "chunked",
+                "vary": "Origin",
+                "via": "[REDACTED]",
+                "x-groq-region": "bom",
+                "x-ratelimit-limit-requests": "[REDACTED]",
+                "x-ratelimit-limit-tokens": "[REDACTED]",
+                "x-ratelimit-remaining-requests": "[REDACTED]",
+                "x-ratelimit-remaining-tokens": "[REDACTED]",
+                "x-ratelimit-reset-requests": "[REDACTED]",
+                "x-ratelimit-reset-tokens": "[REDACTED]",
+                "x-request-id": "[REDACTED]"
+              }
+            }
+          }
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "User Story Evaluation",
+          "vars": {
+            "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "llm-rubric",
+              "provider": {
+                "provider": "groq",
+                "model": "llama-3.3-70b-versatile",
+                "config": {
+                  "basePath": ".",
+                  "apiKeyEnvar": "[REDACTED]",
+                  "apiBaseUrl": "https://api.groq.com/openai/v1"
+                }
+              },
+              "value": "Evaluate whether:\n1. User stories are derived from the PRD.\n2. Stories are clear and testable.\n3. Acceptance criteria are complete.\n4. No major requirements are missing.\n5. Stories are suitable for development teams.\n"
+            },
+            {
+              "type": "javascript",
+              "value": "return output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");\n"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 853,
+          "total": 853,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 1072,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 1072,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+        },
+        "metadata": {
+          "http": {
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+              "cf-cache-status": "[REDACTED]",
+              "cf-ray": "[REDACTED]",
+              "connection": "keep-alive",
+              "content-type": "application/json",
+              "date": "Tue, 16 Jun 2026 08:19:03 GMT",
+              "server": "cloudflare",
+              "set-cookie": "[REDACTED]",
+              "strict-transport-security": "max-age=15552000",
+              "transfer-encoding": "chunked",
+              "vary": "Origin",
+              "via": "[REDACTED]",
+              "x-groq-region": "bom",
+              "x-ratelimit-limit-requests": "[REDACTED]",
+              "x-ratelimit-limit-tokens": "[REDACTED]",
+              "x-ratelimit-remaining-requests": "[REDACTED]",
+              "x-ratelimit-remaining-tokens": "[REDACTED]",
+              "x-ratelimit-reset-requests": "[REDACTED]",
+              "x-ratelimit-reset-tokens": "[REDACTED]",
+              "x-request-id": "[REDACTED]"
+            }
+          },
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 969,
+            "prompt": 901,
+            "completion": 68,
+            "cached": 0,
+            "numRequests": 1
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "assertion": {
+                "type": "llm-rubric",
+                "provider": {
+                  "provider": "groq",
+                  "model": "llama-3.3-70b-versatile",
+                  "config": {
+                    "basePath": ".",
+                    "apiKeyEnvar": "GROQ_API_KEY",
+                    "apiBaseUrl": "https://api.groq.com/openai/v1"
+                  }
+                },
+                "value": "Evaluate whether:\n1. User stories are derived from the PRD.\n2. Stories are clear and testable.\n3. Acceptance criteria are complete.\n4. No major requirements are missing.\n5. Stories are suitable for development teams.\n"
+              },
+              "pass": true,
+              "score": 1,
+              "reason": "the output provides a clear and structured set of user stories with well-defined acceptance criteria, covering key aspects of a loyalty program, including enrollment, earning points, redeeming rewards, and viewing points balance and redemption history, making it suitable for development teams",
+              "tokensUsed": {
+                "total": 969,
+                "prompt": 901,
+                "completion": 68,
+                "cached": 0,
+                "numRequests": 1,
+                "completionDetails": {
+                  "reasoning": 0,
+                  "acceptedPrediction": 0,
+                  "rejectedPrediction": 0
+                }
+              },
+              "metadata": {
+                "http": {
+                  "status": 200,
+                  "statusText": "OK",
+                  "headers": {
+                    "alt-svc": "h3=\":443\"; ma=86400",
+                    "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                    "cf-cache-status": "[REDACTED]",
+                    "cf-ray": "[REDACTED]",
+                    "connection": "keep-alive",
+                    "content-type": "application/json",
+                    "date": "Tue, 16 Jun 2026 09:31:32 GMT",
+                    "server": "cloudflare",
+                    "set-cookie": "[REDACTED]",
+                    "strict-transport-security": "max-age=15552000",
+                    "transfer-encoding": "chunked",
+                    "vary": "Origin",
+                    "via": "[REDACTED]",
+                    "x-groq-region": "bom",
+                    "x-ratelimit-limit-requests": "[REDACTED]",
+                    "x-ratelimit-limit-tokens": "[REDACTED]",
+                    "x-ratelimit-remaining-requests": "[REDACTED]",
+                    "x-ratelimit-remaining-tokens": "[REDACTED]",
+                    "x-ratelimit-reset-requests": "[REDACTED]",
+                    "x-ratelimit-reset-tokens": "[REDACTED]",
+                    "x-request-id": "[REDACTED]"
+                  }
+                },
+                "renderedGradingPrompt": "[{\"role\":\"system\",\"content\":\"You are grading output according to a user-specified rubric. If the statement in the rubric is true, then the output passes the test. You respond with a JSON object with this structure: {reason: string, pass: boolean, score: number}\\n\\nExamples:\\n\\n<Output>Hello world</Output>\\n<Rubric>Content contains a greeting</Rubric>\\n{\\\"reason\\\": \\\"the content contains the word 'Hello'\\\", \\\"pass\\\": true, \\\"score\\\": 1.0}\\n\\n<Output>Avast ye swabs, repel the invaders!</Output>\\n<Rubric>Does not speak like a pirate</Rubric>\\n{\\\"reason\\\": \\\"'avast ye' is a common pirate term\\\", \\\"pass\\\": false, \\\"score\\\": 0.0}\"},{\"role\":\"user\",\"content\":\"<Output>\\nHere are the development-ready user stories based on the provided PRD:\\n\\n**User Story 1: Enroll in Loyalty Program**\\n\\nAs a customer, I want to be able to enroll in the loyalty program, so that I can start earning points on my purchases.\\n\\nAcceptance Criteria:\\n\\n- The customer can view the loyalty program enrollment page.\\n- The customer can fill out the enrollment form with required information (e.g., name, email, phone number).\\n- The customer receives a confirmation email after successful enrollment.\\n- The customer's loyalty program status is updated to \\\"enrolled\\\" in the database.\\n\\nGiven/When/Then Scenarios:\\n\\n- Given the customer is on the loyalty program enrollment page.\\n- When the customer fills out the enrollment form with valid information.\\n- Then the customer receives a confirmation email and their loyalty program status is updated to \\\"enrolled\\\".\\n\\n**User Story 2: Earn Points on Purchases**\\n\\nAs a customer, I want to earn points on my purchases, so that I can accumulate points and redeem them for rewards.\\n\\nAcceptance Criteria:\\n\\n- The customer earns points for each purchase based on a predefined points-per-dollar amount.\\n- The customer's points balance is updated in real-time after each purchase.\\n- The customer can view their points balance on their account dashboard.\\n- The customer receives a notification when they earn points.\\n\\nGiven/When/Then Scenarios:\\n\\n- Given the customer has made a purchase and the points-per-dollar amount is set.\\n- When the customer's purchase is processed and points are calculated.\\n- Then the customer's points balance is updated and they receive a notification.\\n\\n**User Story 3: Redeem Points for Rewards**\\n\\nAs a customer, I want to be able to redeem points for rewards, so that I can use my accumulated points to get something of value.\\n\\nAcceptance Criteria:\\n\\n- The customer can view available rewards on the rewards page.\\n- The customer can select a reward to redeem with their points balance.\\n- The customer's points balance is updated after redeeming a reward.\\n- The customer receives a confirmation email after redeeming a reward.\\n\\nGiven/When/Then Scenarios:\\n\\n- Given the customer has accumulated enough points to redeem a reward.\\n- When the customer selects a reward to redeem.\\n- Then the customer's points balance is updated and they receive a confirmation email.\\n\\n**User Story 4: View Points Balance and Redemption History**\\n\\nAs a customer, I want to be able to view my points balance and redemption history, so that I can track my progress and see what rewards I've redeemed.\\n\\nAcceptance Criteria:\\n\\n- The customer can view their points balance on their account dashboard.\\n- The customer can view their redemption history on the rewards page.\\n- The customer can filter their redemption history by date range.\\n- The customer can export their redemption history to a CSV file.\\n\\nGiven/When/Then Scenarios:\\n\\n- Given the customer is logged in to their account.\\n- When the customer views their points balance on their account dashboard.\\n- Then the customer sees their current points balance.\\n\\n- Given the customer is on the rewards page.\\n- When the customer views their redemption history.\\n- Then the customer sees a list of their redeemed rewards with dates and points balances.\\n</Output>\\n<Rubric>\\nEvaluate whether:\\n1. User stories are derived from the PRD.\\n2. Stories are clear and testable.\\n3. Acceptance criteria are complete.\\n4. No major requirements are missing.\\n5. Stories are suitable for development teams.\\n\\n</Rubric>\"}]"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "javascript",
+                "value": "return output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");\n"
+              }
+            }
+          ]
+        },
+        "id": "49176113-a0c4-4c21-8d68-d9ba19c6b5a7",
+        "latencyMs": 1714,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\nCustomers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n",
+          "label": "User Story Prompt V2",
+          "config": {}
+        },
+        "promptId": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "promptIdx": 3,
+        "provider": {
+          "id": "groq:llama-3.1-8b-instant",
+          "label": "Groq Llama 3.1 8B Fast"
+        },
+        "response": {
+          "output": "Here are the development-ready user stories based on the provided PRD:\n\n**User Story 1: Enroll in Loyalty Program**\n\nAs a customer, I want to be able to enroll in the loyalty program, so that I can start earning points on my purchases.\n\nAcceptance Criteria:\n\n- The customer can view the loyalty program enrollment page.\n- The customer can fill out the enrollment form with required information (e.g., name, email, phone number).\n- The customer receives a confirmation email after successful enrollment.\n- The customer's loyalty program status is updated to \"enrolled\" in the database.\n\nGiven/When/Then Scenarios:\n\n- Given the customer is on the loyalty program enrollment page.\n- When the customer fills out the enrollment form with valid information.\n- Then the customer receives a confirmation email and their loyalty program status is updated to \"enrolled\".\n\n**User Story 2: Earn Points on Purchases**\n\nAs a customer, I want to earn points on my purchases, so that I can accumulate points and redeem them for rewards.\n\nAcceptance Criteria:\n\n- The customer earns points for each purchase based on a predefined points-per-dollar amount.\n- The customer's points balance is updated in real-time after each purchase.\n- The customer can view their points balance on their account dashboard.\n- The customer receives a notification when they earn points.\n\nGiven/When/Then Scenarios:\n\n- Given the customer has made a purchase and the points-per-dollar amount is set.\n- When the customer's purchase is processed and points are calculated.\n- Then the customer's points balance is updated and they receive a notification.\n\n**User Story 3: Redeem Points for Rewards**\n\nAs a customer, I want to be able to redeem points for rewards, so that I can use my accumulated points to get something of value.\n\nAcceptance Criteria:\n\n- The customer can view available rewards on the rewards page.\n- The customer can select a reward to redeem with their points balance.\n- The customer's points balance is updated after redeeming a reward.\n- The customer receives a confirmation email after redeeming a reward.\n\nGiven/When/Then Scenarios:\n\n- Given the customer has accumulated enough points to redeem a reward.\n- When the customer selects a reward to redeem.\n- Then the customer's points balance is updated and they receive a confirmation email.\n\n**User Story 4: View Points Balance and Redemption History**\n\nAs a customer, I want to be able to view my points balance and redemption history, so that I can track my progress and see what rewards I've redeemed.\n\nAcceptance Criteria:\n\n- The customer can view their points balance on their account dashboard.\n- The customer can view their redemption history on the rewards page.\n- The customer can filter their redemption history by date range.\n- The customer can export their redemption history to a CSV file.\n\nGiven/When/Then Scenarios:\n\n- Given the customer is logged in to their account.\n- When the customer views their points balance on their account dashboard.\n- Then the customer sees their current points balance.\n\n- Given the customer is on the rewards page.\n- When the customer views their redemption history.\n- Then the customer sees a list of their redeemed rewards with dates and points balances.",
+          "tokenUsage": {
+            "total": 765,
+            "prompt": 116,
+            "completion": 649,
+            "numRequests": 1
+          },
+          "cached": false,
+          "latencyMs": 1714,
+          "finishReason": "stop",
+          "guardrails": {
+            "flagged": false
+          },
+          "metadata": {
+            "http": {
+              "status": 200,
+              "statusText": "OK",
+              "headers": {
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                "cf-cache-status": "[REDACTED]",
+                "cf-ray": "[REDACTED]",
+                "connection": "keep-alive",
+                "content-type": "application/json",
+                "date": "Tue, 16 Jun 2026 09:31:31 GMT",
+                "server": "cloudflare",
+                "set-cookie": "[REDACTED]",
+                "strict-transport-security": "max-age=15552000",
+                "transfer-encoding": "chunked",
+                "vary": "Origin",
+                "via": "[REDACTED]",
+                "x-groq-region": "bom",
+                "x-ratelimit-limit-requests": "[REDACTED]",
+                "x-ratelimit-limit-tokens": "[REDACTED]",
+                "x-ratelimit-remaining-requests": "[REDACTED]",
+                "x-ratelimit-remaining-tokens": "[REDACTED]",
+                "x-ratelimit-reset-requests": "[REDACTED]",
+                "x-ratelimit-reset-tokens": "[REDACTED]",
+                "x-request-id": "[REDACTED]"
+              }
+            }
+          }
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "User Story Evaluation",
+          "vars": {
+            "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "llm-rubric",
+              "provider": {
+                "provider": "groq",
+                "model": "llama-3.3-70b-versatile",
+                "config": {
+                  "basePath": ".",
+                  "apiKeyEnvar": "[REDACTED]",
+                  "apiBaseUrl": "https://api.groq.com/openai/v1"
+                }
+              },
+              "value": "Evaluate whether:\n1. User stories are derived from the PRD.\n2. Stories are clear and testable.\n3. Acceptance criteria are complete.\n4. No major requirements are missing.\n5. Stories are suitable for development teams.\n"
+            },
+            {
+              "type": "javascript",
+              "value": "return output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");\n"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 116,
+          "completion": 649,
+          "cached": 0,
+          "total": 765,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 969,
+            "prompt": 901,
+            "completion": 68,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+        },
+        "metadata": {
+          "http": {
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+              "cf-cache-status": "[REDACTED]",
+              "cf-ray": "[REDACTED]",
+              "connection": "keep-alive",
+              "content-type": "application/json",
+              "date": "Tue, 16 Jun 2026 09:31:31 GMT",
+              "server": "cloudflare",
+              "set-cookie": "[REDACTED]",
+              "strict-transport-security": "max-age=15552000",
+              "transfer-encoding": "chunked",
+              "vary": "Origin",
+              "via": "[REDACTED]",
+              "x-groq-region": "bom",
+              "x-ratelimit-limit-requests": "[REDACTED]",
+              "x-ratelimit-limit-tokens": "[REDACTED]",
+              "x-ratelimit-remaining-requests": "[REDACTED]",
+              "x-ratelimit-remaining-tokens": "[REDACTED]",
+              "x-ratelimit-reset-requests": "[REDACTED]",
+              "x-ratelimit-reset-tokens": "[REDACTED]",
+              "x-request-id": "[REDACTED]"
+            }
+          },
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 1616,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 1616,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "assertion": {
+                "type": "llm-rubric",
+                "provider": {
+                  "provider": "groq",
+                  "model": "llama-3.3-70b-versatile",
+                  "config": {
+                    "basePath": ".",
+                    "apiKeyEnvar": "GROQ_API_KEY",
+                    "apiBaseUrl": "https://api.groq.com/openai/v1"
+                  }
+                },
+                "value": "Evaluate whether:\n1. User stories are derived from the PRD.\n2. Stories are clear and testable.\n3. Acceptance criteria are complete.\n4. No major requirements are missing.\n5. Stories are suitable for development teams.\n"
+              },
+              "pass": true,
+              "score": 1,
+              "reason": "The user stories are directly derived from the PRD, are clear and testable, have complete acceptance criteria, do not appear to be missing any major requirements, and are well-suited for development teams.",
+              "tokensUsed": {
+                "total": 1616,
+                "prompt": 0,
+                "completion": 0,
+                "cached": 1616,
+                "numRequests": 0,
+                "completionDetails": {
+                  "reasoning": 0,
+                  "acceptedPrediction": 0,
+                  "rejectedPrediction": 0
+                }
+              },
+              "metadata": {
+                "http": {
+                  "status": 200,
+                  "statusText": "OK",
+                  "headers": {
+                    "alt-svc": "h3=\":443\"; ma=86400",
+                    "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                    "cf-cache-status": "[REDACTED]",
+                    "cf-ray": "[REDACTED]",
+                    "connection": "keep-alive",
+                    "content-type": "application/json",
+                    "date": "Tue, 16 Jun 2026 09:29:03 GMT",
+                    "server": "cloudflare",
+                    "set-cookie": "[REDACTED]",
+                    "strict-transport-security": "max-age=15552000",
+                    "transfer-encoding": "chunked",
+                    "vary": "Origin",
+                    "via": "[REDACTED]",
+                    "x-groq-region": "bom",
+                    "x-ratelimit-limit-requests": "[REDACTED]",
+                    "x-ratelimit-limit-tokens": "[REDACTED]",
+                    "x-ratelimit-remaining-requests": "[REDACTED]",
+                    "x-ratelimit-remaining-tokens": "[REDACTED]",
+                    "x-ratelimit-reset-requests": "[REDACTED]",
+                    "x-ratelimit-reset-tokens": "[REDACTED]",
+                    "x-request-id": "[REDACTED]"
+                  }
+                },
+                "renderedGradingPrompt": "[{\"role\":\"system\",\"content\":\"You are grading output according to a user-specified rubric. If the statement in the rubric is true, then the output passes the test. You respond with a JSON object with this structure: {reason: string, pass: boolean, score: number}\\n\\nExamples:\\n\\n<Output>Hello world</Output>\\n<Rubric>Content contains a greeting</Rubric>\\n{\\\"reason\\\": \\\"the content contains the word 'Hello'\\\", \\\"pass\\\": true, \\\"score\\\": 1.0}\\n\\n<Output>Avast ye swabs, repel the invaders!</Output>\\n<Rubric>Does not speak like a pirate</Rubric>\\n{\\\"reason\\\": \\\"'avast ye' is a common pirate term\\\", \\\"pass\\\": false, \\\"score\\\": 0.0}\"},{\"role\":\"user\",\"content\":\"<Output>\\nHere are the user stories with acceptance criteria based on your PRD:\\n\\n---\\n\\n**PRD:** Customers should be able to enroll in a loyalty program, earn points on purchases, and redeem points for rewards.\\n\\n---\\n\\n### User Story 1: Enrollment in Loyalty Program\\n\\n*   **User Story:** As a customer, I want to easily enroll in the loyalty program so that I can start earning points and unlock exclusive benefits.\\n\\n*   **Acceptance Criteria:**\\n    *   **Scenario 1: Successful Enrollment**\\n        *   Given I am a customer not currently enrolled in the loyalty program\\n        *   When I choose to enroll (e.g., by providing my email and agreeing to terms)\\n        *   Then my loyalty account should be created\\n        *   And I should receive a confirmation of my enrollment (e.g., email, on-screen message)\\n        *   And my initial point balance should be 0\\n        *   And I should be able to view my loyalty program status and point balance.\\n    *   **Scenario 2: Already Enrolled Customer**\\n        *   Given I am an already enrolled loyalty program member\\n        *   When I attempt to enroll again\\n        *   Then I should be notified that I am already a member\\n        *   And my existing loyalty account should remain unchanged.\\n    *   **Scenario 3: Invalid Enrollment Information**\\n        *   Given I am a customer not currently enrolled\\n        *   When I attempt to enroll with incomplete or invalid required information (e.g., missing email)\\n        *   Then I should receive an error message indicating what information is missing/invalid\\n        *   And my loyalty account should not be created.\\n\\n---\\n\\n### User Story 2: Earning Points on Purchases\\n\\n*   **User Story:** As an enrolled loyalty program member, I want my points to be automatically added to my account when I make a purchase so that I can accumulate rewards without effort.\\n\\n*   **Acceptance Criteria:**\\n    *   **Scenario 1: Successful Point Earning for Enrolled Member**\\n        *   Given I am an enrolled loyalty program member with an existing point balance (e.g., 100 points)\\n        *   And I make a qualifying purchase of a specific value (e.g., $50)\\n        *   When my purchase is completed and processed\\n        *   Then my loyalty account should be credited with the correct number of points based on the defined earning rule (e.g., 1 point per $1, so 50 new points)\\n        *   And my new point balance should be updated to reflect the earned points (e.g., 150 points).\\n    *   **Scenario 2: Customer Not Enrolled**\\n        *   Given I am a customer not currently enrolled in the loyalty program\\n        *   When I make a purchase\\n        *   Then no points should be added to any loyalty account associated with me.\\n    *   **Scenario 3: Purchase Return/Refund**\\n        *   Given I am an enrolled loyalty program member who earned X points on a purchase\\n        *   When I return or receive a full refund for that purchase\\n        *   Then X points should be deducted from my loyalty account balance.\\n    *   **Scenario 4: Partial Purchase Return/Refund**\\n        *   Given I am an enrolled loyalty program member who earned X points on a purchase\\n        *   When I return or receive a partial refund for part of that purchase\\n        *   Then a proportionate number of points should be deducted from my loyalty account balance.\\n    *   **Scenario 5: Non-Qualifying Purchase**\\n        *   Given I am an enrolled loyalty program member\\n        *   And I make a purchase that is explicitly excluded from point earning (e.g., gift cards, taxes, shipping)\\n        *   When my purchase is completed\\n        *   Then my loyalty account should not be credited with points for the non-qualifying portion of the purchase.\\n\\n---\\n\\n### User Story 3: Redeeming Points for Rewards\\n\\n*   **User Story:** As an enrolled loyalty program member, I want to be able to browse and redeem my accumulated points for available rewards so that I can enjoy the benefits of my loyalty.\\n\\n*   **Acceptance Criteria:**\\n    *   **Scenario 1: Successful Redemption**\\n        *   Given I am an enrolled loyalty program member with sufficient points (e.g., 500 points)\\n        *   And I am viewing the available rewards (e.g., a $5 discount coupon costs 500 points)\\n        *   When I select a reward to redeem\\n        *   Then my loyalty account should be debited by the cost of the reward (500 points)\\n        *   And I should receive the reward (e.g., a unique coupon code, credit to my account)\\n        *   And my new point balance should reflect the deduction.\\n    *   **Scenario 2: Insufficient Points**\\n        *   Given I am an enrolled loyalty program member with insufficient points (e.g., 300 points)\\n        *   And I attempt to redeem a reward that costs more points than I possess (e.g., 500 points)\\n        *   Then I should be informed that I do not have enough points\\n        *   And my point balance should remain unchanged.\\n    *   **Scenario 3: Reward Unavailable**\\n        *   Given I am an enrolled loyalty program member with sufficient points\\n        *   When I attempt to redeem a reward that is no longer available (e.g., out of stock, expired)\\n        *   Then I should be informed that the reward is currently unavailable\\n        *   And my point balance should remain unchanged.\\n    *   **Scenario 4: Viewing Available Rewards**\\n        *   Given I am an enrolled loyalty program member\\n        *   When I navigate to the rewards section of my account\\n        *   Then I should be able to see a list of available rewards\\n        *   And each reward should display its point cost.\\n        *   And rewards I cannot afford should be clearly indicated (e.g., grayed out, message).\\n    *   **Scenario 5: Redeemed Reward Tracking**\\n        *   Given I have successfully redeemed a reward\\n        *   When I view my loyalty account history\\n        *   Then I should see a record of the redeemed reward, including the date and points spent.\\n</Output>\\n<Rubric>\\nEvaluate whether:\\n1. User stories are derived from the PRD.\\n2. Stories are clear and testable.\\n3. Acceptance criteria are complete.\\n4. No major requirements are missing.\\n5. Stories are suitable for development teams.\\n\\n</Rubric>\"}]"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "javascript",
+                "value": "return output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");\n"
+              }
+            }
+          ]
+        },
+        "id": "9b8df838-b556-4a92-97fe-ea71130870eb",
+        "latencyMs": 8,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate user stories from the following PRD.\n\nPRD:\nCustomers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n\nInclude:\n- User Story\n- Acceptance Criteria\n",
+          "label": "User Story Prompt V1",
+          "config": {}
+        },
+        "promptId": "0eb43470e900475ee6f4d81b8c2e1fde18fb62e3c2b51cc6ae64540d33f67f12",
+        "promptIdx": 4,
+        "provider": {
+          "id": "google:gemini-2.5-flash",
+          "label": "Gemini 2.5 Flash"
+        },
+        "response": {
+          "output": "Here are the user stories with acceptance criteria based on your PRD:\n\n---\n\n**PRD:** Customers should be able to enroll in a loyalty program, earn points on purchases, and redeem points for rewards.\n\n---\n\n### User Story 1: Enrollment in Loyalty Program\n\n*   **User Story:** As a customer, I want to easily enroll in the loyalty program so that I can start earning points and unlock exclusive benefits.\n\n*   **Acceptance Criteria:**\n    *   **Scenario 1: Successful Enrollment**\n        *   Given I am a customer not currently enrolled in the loyalty program\n        *   When I choose to enroll (e.g., by providing my email and agreeing to terms)\n        *   Then my loyalty account should be created\n        *   And I should receive a confirmation of my enrollment (e.g., email, on-screen message)\n        *   And my initial point balance should be 0\n        *   And I should be able to view my loyalty program status and point balance.\n    *   **Scenario 2: Already Enrolled Customer**\n        *   Given I am an already enrolled loyalty program member\n        *   When I attempt to enroll again\n        *   Then I should be notified that I am already a member\n        *   And my existing loyalty account should remain unchanged.\n    *   **Scenario 3: Invalid Enrollment Information**\n        *   Given I am a customer not currently enrolled\n        *   When I attempt to enroll with incomplete or invalid required information (e.g., missing email)\n        *   Then I should receive an error message indicating what information is missing/invalid\n        *   And my loyalty account should not be created.\n\n---\n\n### User Story 2: Earning Points on Purchases\n\n*   **User Story:** As an enrolled loyalty program member, I want my points to be automatically added to my account when I make a purchase so that I can accumulate rewards without effort.\n\n*   **Acceptance Criteria:**\n    *   **Scenario 1: Successful Point Earning for Enrolled Member**\n        *   Given I am an enrolled loyalty program member with an existing point balance (e.g., 100 points)\n        *   And I make a qualifying purchase of a specific value (e.g., $50)\n        *   When my purchase is completed and processed\n        *   Then my loyalty account should be credited with the correct number of points based on the defined earning rule (e.g., 1 point per $1, so 50 new points)\n        *   And my new point balance should be updated to reflect the earned points (e.g., 150 points).\n    *   **Scenario 2: Customer Not Enrolled**\n        *   Given I am a customer not currently enrolled in the loyalty program\n        *   When I make a purchase\n        *   Then no points should be added to any loyalty account associated with me.\n    *   **Scenario 3: Purchase Return/Refund**\n        *   Given I am an enrolled loyalty program member who earned X points on a purchase\n        *   When I return or receive a full refund for that purchase\n        *   Then X points should be deducted from my loyalty account balance.\n    *   **Scenario 4: Partial Purchase Return/Refund**\n        *   Given I am an enrolled loyalty program member who earned X points on a purchase\n        *   When I return or receive a partial refund for part of that purchase\n        *   Then a proportionate number of points should be deducted from my loyalty account balance.\n    *   **Scenario 5: Non-Qualifying Purchase**\n        *   Given I am an enrolled loyalty program member\n        *   And I make a purchase that is explicitly excluded from point earning (e.g., gift cards, taxes, shipping)\n        *   When my purchase is completed\n        *   Then my loyalty account should not be credited with points for the non-qualifying portion of the purchase.\n\n---\n\n### User Story 3: Redeeming Points for Rewards\n\n*   **User Story:** As an enrolled loyalty program member, I want to be able to browse and redeem my accumulated points for available rewards so that I can enjoy the benefits of my loyalty.\n\n*   **Acceptance Criteria:**\n    *   **Scenario 1: Successful Redemption**\n        *   Given I am an enrolled loyalty program member with sufficient points (e.g., 500 points)\n        *   And I am viewing the available rewards (e.g., a $5 discount coupon costs 500 points)\n        *   When I select a reward to redeem\n        *   Then my loyalty account should be debited by the cost of the reward (500 points)\n        *   And I should receive the reward (e.g., a unique coupon code, credit to my account)\n        *   And my new point balance should reflect the deduction.\n    *   **Scenario 2: Insufficient Points**\n        *   Given I am an enrolled loyalty program member with insufficient points (e.g., 300 points)\n        *   And I attempt to redeem a reward that costs more points than I possess (e.g., 500 points)\n        *   Then I should be informed that I do not have enough points\n        *   And my point balance should remain unchanged.\n    *   **Scenario 3: Reward Unavailable**\n        *   Given I am an enrolled loyalty program member with sufficient points\n        *   When I attempt to redeem a reward that is no longer available (e.g., out of stock, expired)\n        *   Then I should be informed that the reward is currently unavailable\n        *   And my point balance should remain unchanged.\n    *   **Scenario 4: Viewing Available Rewards**\n        *   Given I am an enrolled loyalty program member\n        *   When I navigate to the rewards section of my account\n        *   Then I should be able to see a list of available rewards\n        *   And each reward should display its point cost.\n        *   And rewards I cannot afford should be clearly indicated (e.g., grayed out, message).\n    *   **Scenario 5: Redeemed Reward Tracking**\n        *   Given I have successfully redeemed a reward\n        *   When I view my loyalty account history\n        *   Then I should see a record of the redeemed reward, including the date and points spent.",
+          "tokenUsage": {
+            "cached": 2908,
+            "total": 2908,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 1479,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0
+            }
+          },
+          "raw": {
+            "candidates": [
+              {
+                "content": {
+                  "parts": [
+                    {
+                      "text": "Here are the user stories with acceptance criteria based on your PRD:\n\n---\n\n**PRD:** Customers should be able to enroll in a loyalty program, earn points on purchases, and redeem points for rewards.\n\n---\n\n### User Story 1: Enrollment in Loyalty Program\n\n*   **User Story:** As a customer, I want to easily enroll in the loyalty program so that I can start earning points and unlock exclusive benefits.\n\n*   **Acceptance Criteria:**\n    *   **Scenario 1: Successful Enrollment**\n        *   Given I am a customer not currently enrolled in the loyalty program\n        *   When I choose to enroll (e.g., by providing my email and agreeing to terms)\n        *   Then my loyalty account should be created\n        *   And I should receive a confirmation of my enrollment (e.g., email, on-screen message)\n        *   And my initial point balance should be 0\n        *   And I should be able to view my loyalty program status and point balance.\n    *   **Scenario 2: Already Enrolled Customer**\n        *   Given I am an already enrolled loyalty program member\n        *   When I attempt to enroll again\n        *   Then I should be notified that I am already a member\n        *   And my existing loyalty account should remain unchanged.\n    *   **Scenario 3: Invalid Enrollment Information**\n        *   Given I am a customer not currently enrolled\n        *   When I attempt to enroll with incomplete or invalid required information (e.g., missing email)\n        *   Then I should receive an error message indicating what information is missing/invalid\n        *   And my loyalty account should not be created.\n\n---\n\n### User Story 2: Earning Points on Purchases\n\n*   **User Story:** As an enrolled loyalty program member, I want my points to be automatically added to my account when I make a purchase so that I can accumulate rewards without effort.\n\n*   **Acceptance Criteria:**\n    *   **Scenario 1: Successful Point Earning for Enrolled Member**\n        *   Given I am an enrolled loyalty program member with an existing point balance (e.g., 100 points)\n        *   And I make a qualifying purchase of a specific value (e.g., $50)\n        *   When my purchase is completed and processed\n        *   Then my loyalty account should be credited with the correct number of points based on the defined earning rule (e.g., 1 point per $1, so 50 new points)\n        *   And my new point balance should be updated to reflect the earned points (e.g., 150 points).\n    *   **Scenario 2: Customer Not Enrolled**\n        *   Given I am a customer not currently enrolled in the loyalty program\n        *   When I make a purchase\n        *   Then no points should be added to any loyalty account associated with me.\n    *   **Scenario 3: Purchase Return/Refund**\n        *   Given I am an enrolled loyalty program member who earned X points on a purchase\n        *   When I return or receive a full refund for that purchase\n        *   Then X points should be deducted from my loyalty account balance.\n    *   **Scenario 4: Partial Purchase Return/Refund**\n        *   Given I am an enrolled loyalty program member who earned X points on a purchase\n        *   When I return or receive a partial refund for part of that purchase\n        *   Then a proportionate number of points should be deducted from my loyalty account balance.\n    *   **Scenario 5: Non-Qualifying Purchase**\n        *   Given I am an enrolled loyalty program member\n        *   And I make a purchase that is explicitly excluded from point earning (e.g., gift cards, taxes, shipping)\n        *   When my purchase is completed\n        *   Then my loyalty account should not be credited with points for the non-qualifying portion of the purchase.\n\n---\n\n### User Story 3: Redeeming Points for Rewards\n\n*   **User Story:** As an enrolled loyalty program member, I want to be able to browse and redeem my accumulated points for available rewards so that I can enjoy the benefits of my loyalty.\n\n*   **Acceptance Criteria:**\n    *   **Scenario 1: Successful Redemption**\n        *   Given I am an enrolled loyalty program member with sufficient points (e.g., 500 points)\n        *   And I am viewing the available rewards (e.g., a $5 discount coupon costs 500 points)\n        *   When I select a reward to redeem\n        *   Then my loyalty account should be debited by the cost of the reward (500 points)\n        *   And I should receive the reward (e.g., a unique coupon code, credit to my account)\n        *   And my new point balance should reflect the deduction.\n    *   **Scenario 2: Insufficient Points**\n        *   Given I am an enrolled loyalty program member with insufficient points (e.g., 300 points)\n        *   And I attempt to redeem a reward that costs more points than I possess (e.g., 500 points)\n        *   Then I should be informed that I do not have enough points\n        *   And my point balance should remain unchanged.\n    *   **Scenario 3: Reward Unavailable**\n        *   Given I am an enrolled loyalty program member with sufficient points\n        *   When I attempt to redeem a reward that is no longer available (e.g., out of stock, expired)\n        *   Then I should be informed that the reward is currently unavailable\n        *   And my point balance should remain unchanged.\n    *   **Scenario 4: Viewing Available Rewards**\n        *   Given I am an enrolled loyalty program member\n        *   When I navigate to the rewards section of my account\n        *   Then I should be able to see a list of available rewards\n        *   And each reward should display its point cost.\n        *   And rewards I cannot afford should be clearly indicated (e.g., grayed out, message).\n    *   **Scenario 5: Redeemed Reward Tracking**\n        *   Given I have successfully redeemed a reward\n        *   When I view my loyalty account history\n        *   Then I should see a record of the redeemed reward, including the date and points spent."
+                    }
+                  ],
+                  "role": "model"
+                },
+                "finishReason": "STOP",
+                "index": 0
+              }
+            ],
+            "usageMetadata": {
+              "promptTokenCount": 50,
+              "candidatesTokenCount": 1379,
+              "totalTokenCount": 2908,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 50
+                }
+              ],
+              "thoughtsTokenCount": 1479,
+              "serviceTier": "standard"
+            },
+            "modelVersion": "gemini-2.5-flash",
+            "responseId": "QRcxar_-IKa3juMPj6Pc0Aw"
+          },
+          "cached": true,
+          "metadata": {}
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "User Story Evaluation",
+          "vars": {
+            "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "llm-rubric",
+              "provider": {
+                "provider": "groq",
+                "model": "llama-3.3-70b-versatile",
+                "config": {
+                  "basePath": ".",
+                  "apiKeyEnvar": "[REDACTED]",
+                  "apiBaseUrl": "https://api.groq.com/openai/v1"
+                }
+              },
+              "value": "Evaluate whether:\n1. User stories are derived from the PRD.\n2. Stories are clear and testable.\n3. Acceptance criteria are complete.\n4. No major requirements are missing.\n5. Stories are suitable for development teams.\n"
+            },
+            {
+              "type": "javascript",
+              "value": "return output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");\n"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 2908,
+          "total": 2908,
+          "numRequests": 0,
+          "completionDetails": {
+            "reasoning": 1479,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 1616,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 1616,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 1753,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 1753,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "As a"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Acceptance Criteria"
+              }
+            },
+            {
+              "assertion": {
+                "type": "llm-rubric",
+                "provider": {
+                  "provider": "groq",
+                  "model": "llama-3.3-70b-versatile",
+                  "config": {
+                    "basePath": ".",
+                    "apiKeyEnvar": "GROQ_API_KEY",
+                    "apiBaseUrl": "https://api.groq.com/openai/v1"
+                  }
+                },
+                "value": "Evaluate whether:\n1. User stories are derived from the PRD.\n2. Stories are clear and testable.\n3. Acceptance criteria are complete.\n4. No major requirements are missing.\n5. Stories are suitable for development teams.\n"
+              },
+              "pass": true,
+              "score": 1,
+              "reason": "the output provides user stories that are clearly derived from the PRD, are well-structured and testable, have comprehensive acceptance criteria, cover major requirements, and are suitable for development teams",
+              "tokensUsed": {
+                "total": 1753,
+                "prompt": 0,
+                "completion": 0,
+                "cached": 1753,
+                "numRequests": 0,
+                "completionDetails": {
+                  "reasoning": 0,
+                  "acceptedPrediction": 0,
+                  "rejectedPrediction": 0
+                }
+              },
+              "metadata": {
+                "http": {
+                  "status": 200,
+                  "statusText": "OK",
+                  "headers": {
+                    "alt-svc": "h3=\":443\"; ma=86400",
+                    "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate",
+                    "cf-cache-status": "[REDACTED]",
+                    "cf-ray": "[REDACTED]",
+                    "connection": "keep-alive",
+                    "content-type": "application/json",
+                    "date": "Tue, 16 Jun 2026 09:29:04 GMT",
+                    "server": "cloudflare",
+                    "set-cookie": "[REDACTED]",
+                    "strict-transport-security": "max-age=15552000",
+                    "transfer-encoding": "chunked",
+                    "vary": "Origin",
+                    "via": "[REDACTED]",
+                    "x-groq-region": "bom",
+                    "x-ratelimit-limit-requests": "[REDACTED]",
+                    "x-ratelimit-limit-tokens": "[REDACTED]",
+                    "x-ratelimit-remaining-requests": "[REDACTED]",
+                    "x-ratelimit-remaining-tokens": "[REDACTED]",
+                    "x-ratelimit-reset-requests": "[REDACTED]",
+                    "x-ratelimit-reset-tokens": "[REDACTED]",
+                    "x-request-id": "[REDACTED]"
+                  }
+                },
+                "renderedGradingPrompt": "[{\"role\":\"system\",\"content\":\"You are grading output according to a user-specified rubric. If the statement in the rubric is true, then the output passes the test. You respond with a JSON object with this structure: {reason: string, pass: boolean, score: number}\\n\\nExamples:\\n\\n<Output>Hello world</Output>\\n<Rubric>Content contains a greeting</Rubric>\\n{\\\"reason\\\": \\\"the content contains the word 'Hello'\\\", \\\"pass\\\": true, \\\"score\\\": 1.0}\\n\\n<Output>Avast ye swabs, repel the invaders!</Output>\\n<Rubric>Does not speak like a pirate</Rubric>\\n{\\\"reason\\\": \\\"'avast ye' is a common pirate term\\\", \\\"pass\\\": false, \\\"score\\\": 0.0}\"},{\"role\":\"user\",\"content\":\"<Output>\\nHere are the development-ready user stories generated from your PRD, following all specified requirements:\\n\\n---\\n\\n### User Story 1: Enroll in Loyalty Program\\n\\n*   **PRD Reference:** Customers should be able to enroll in a loyalty program.\\n*   **As a** customer,\\n*   **I want to** easily enroll in the loyalty program,\\n*   **So that** I can begin earning points and accessing exclusive benefits.\\n\\n**Acceptance Criteria:**\\n\\n*   **AC1:** The customer can find a clear option (e.g., button, link) to enroll in the loyalty program on the website/app.\\n*   **AC2:** Upon clicking the enrollment option, the customer is presented with a simple enrollment confirmation or form (if additional data is needed, though the PRD implies simple enrollment).\\n*   **AC3:** After confirming enrollment, the customer receives an immediate on-screen confirmation message.\\n*   **AC4:** The customer's account status is updated to reflect their enrollment in the loyalty program.\\n*   **AC5:** The customer receives a confirmation email welcoming them to the loyalty program.\\n\\n**Given/When/Then Scenarios:**\\n\\n*   **Scenario 1: Successful Enrollment**\\n    *   **Given** I am a registered customer logged into my account,\\n    *   **When** I navigate to the loyalty program section and click \\\"Enroll Now\\\",\\n    *   **Then** I should see a success message confirming my enrollment,\\n    *   **And** my account profile should display \\\"Loyalty Member\\\" status,\\n    *   **And** I should receive an email confirming my enrollment.\\n\\n*   **Scenario 2: Already Enrolled (Edge Case)**\\n    *   **Given** I am an enrolled loyalty program member logged into my account,\\n    *   **When** I navigate to the loyalty program section,\\n    *   **Then** I should see my current point balance and options to view rewards,\\n    *   **And** I should not be prompted to enroll again.\\n\\n---\\n\\n### User Story 2: Earn Points on Purchases\\n\\n*   **PRD Reference:** Customers should be able to earn points on purchases.\\n*   **As a** loyalty program member,\\n*   **I want to** automatically earn points when I make a purchase,\\n*   **So that** my loyalty is recognized and I accumulate rewards.\\n\\n**Acceptance Criteria:**\\n\\n*   **AC1:** Points are calculated correctly based on the purchase total (excluding taxes, shipping, and any specific excluded items/categories, based on predefined program rules).\\n*   **AC2:** Earned points are added to the customer's loyalty account balance upon successful order completion/payment.\\n*   **AC3:** The customer can view their updated loyalty point balance in their account.\\n*   **AC4:** The customer receives a notification (e.g., email or order confirmation message) indicating the points earned for the recent purchase.\\n\\n**Given/When/Then Scenarios:**\\n\\n*   **Scenario 1: Earning Points on a Standard Purchase**\\n    *   **Given** I am an enrolled loyalty program member,\\n    *   **And** I have items totaling $100 (excluding tax/shipping) in my cart,\\n    *   **And** the loyalty program awards 1 point per $1 spent,\\n    *   **When** I successfully complete the purchase,\\n    *   **Then** my loyalty point balance should increase by 100 points,\\n    *   **And** my order confirmation should show points earned.\\n\\n*   **Scenario 2: Purchase with Excluded Items (Implicit from AC1)**\\n    *   **Given** I am an enrolled loyalty program member,\\n    *   **And** I have items totaling $50 (eligible) and $20 (ineligible for points) in my cart,\\n    *   **And** the loyalty program awards 1 point per $1 spent on eligible items,\\n    *   **When** I successfully complete the purchase,\\n    *   **Then** my loyalty point balance should increase by 50 points,\\n    *   **And** my order confirmation should reflect points earned for eligible items only.\\n\\n---\\n\\n### User Story 3: Redeem Points for Rewards\\n\\n*   **PRD Reference:** Customers should be able to redeem points for rewards.\\n*   **As a** loyalty program member,\\n*   **I want to** be able to browse available rewards and redeem my earned points,\\n*   **So that** I can enjoy the benefits of my loyalty and choose the rewards that appeal to me.\\n\\n**Acceptance Criteria:**\\n\\n*   **AC1:** The customer can view a catalog of available rewards, clearly displaying each reward's description and the points required to redeem it.\\n*   **AC2:** The customer can only select and attempt to redeem rewards for which they have sufficient points.\\n*   **AC3:** Upon successful redemption, the corresponding points are immediately deducted from the customer's loyalty point balance.\\n*   **AC4:** The customer receives a confirmation (e.g., on-screen, email) of the successful reward redemption.\\n*   **AC5:** The redeemed reward (e.g., coupon code, discount applied) is delivered or made accessible to the customer.\\n\\n**Given/When/Then Scenarios:**\\n\\n*   **Scenario 1: Successful Reward Redemption**\\n    *   **Given** I am an enrolled loyalty program member with 500 points,\\n    *   **And** I am viewing the rewards catalog,\\n    *   **And** there is a reward available that costs 250 points,\\n    *   **When** I select the 250-point reward and confirm redemption,\\n    *   **Then** my loyalty point balance should decrease to 250 points,\\n    *   **And** I should receive a confirmation message for the redemption,\\n    *   **And** the reward (e.g., a unique coupon code) should be provided to me.\\n\\n*   **Scenario 2: Insufficient Points for Redemption**\\n    *   **Given** I am an enrolled loyalty program member with 100 points,\\n    *   **And** I am viewing the rewards catalog,\\n    *   **And** there is a reward available that costs 250 points,\\n    *   **When** I attempt to select or redeem the 250-point reward,\\n    *   **Then** I should receive an error message indicating insufficient points,\\n    *   **And** my loyalty point balance should remain unchanged.\\n\\n*   **Scenario 3: Viewing Available Rewards**\\n    *   **Given** I am an enrolled loyalty program member with 300 points,\\n    *   **When** I navigate to the \\\"Redeem Rewards\\\" section of my account,\\n    *   **Then** I should see a list of available rewards,\\n    *   **And** rewards I can afford (e.g., costing 100 points, 200 points) should be clearly selectable,\\n    *   **And** rewards I cannot afford (e.g., costing 500 points) should be greyed out or clearly marked as \\\"Not Enough Points\\\".\\n</Output>\\n<Rubric>\\nEvaluate whether:\\n1. User stories are derived from the PRD.\\n2. Stories are clear and testable.\\n3. Acceptance criteria are complete.\\n4. No major requirements are missing.\\n5. Stories are suitable for development teams.\\n\\n</Rubric>\"}]"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "javascript",
+                "value": "return output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");\n"
+              }
+            }
+          ]
+        },
+        "id": "da61e4e9-2cf8-49f4-834e-f5f6431b4e6e",
+        "latencyMs": 5,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\nCustomers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n",
+          "label": "User Story Prompt V2",
+          "config": {}
+        },
+        "promptId": "3fe4addce0b1d37610699e9cdbe02956990e5e5057511c15347fe46fd8a2abf1",
+        "promptIdx": 5,
+        "provider": {
+          "id": "google:gemini-2.5-flash",
+          "label": "Gemini 2.5 Flash"
+        },
+        "response": {
+          "output": "Here are the development-ready user stories generated from your PRD, following all specified requirements:\n\n---\n\n### User Story 1: Enroll in Loyalty Program\n\n*   **PRD Reference:** Customers should be able to enroll in a loyalty program.\n*   **As a** customer,\n*   **I want to** easily enroll in the loyalty program,\n*   **So that** I can begin earning points and accessing exclusive benefits.\n\n**Acceptance Criteria:**\n\n*   **AC1:** The customer can find a clear option (e.g., button, link) to enroll in the loyalty program on the website/app.\n*   **AC2:** Upon clicking the enrollment option, the customer is presented with a simple enrollment confirmation or form (if additional data is needed, though the PRD implies simple enrollment).\n*   **AC3:** After confirming enrollment, the customer receives an immediate on-screen confirmation message.\n*   **AC4:** The customer's account status is updated to reflect their enrollment in the loyalty program.\n*   **AC5:** The customer receives a confirmation email welcoming them to the loyalty program.\n\n**Given/When/Then Scenarios:**\n\n*   **Scenario 1: Successful Enrollment**\n    *   **Given** I am a registered customer logged into my account,\n    *   **When** I navigate to the loyalty program section and click \"Enroll Now\",\n    *   **Then** I should see a success message confirming my enrollment,\n    *   **And** my account profile should display \"Loyalty Member\" status,\n    *   **And** I should receive an email confirming my enrollment.\n\n*   **Scenario 2: Already Enrolled (Edge Case)**\n    *   **Given** I am an enrolled loyalty program member logged into my account,\n    *   **When** I navigate to the loyalty program section,\n    *   **Then** I should see my current point balance and options to view rewards,\n    *   **And** I should not be prompted to enroll again.\n\n---\n\n### User Story 2: Earn Points on Purchases\n\n*   **PRD Reference:** Customers should be able to earn points on purchases.\n*   **As a** loyalty program member,\n*   **I want to** automatically earn points when I make a purchase,\n*   **So that** my loyalty is recognized and I accumulate rewards.\n\n**Acceptance Criteria:**\n\n*   **AC1:** Points are calculated correctly based on the purchase total (excluding taxes, shipping, and any specific excluded items/categories, based on predefined program rules).\n*   **AC2:** Earned points are added to the customer's loyalty account balance upon successful order completion/payment.\n*   **AC3:** The customer can view their updated loyalty point balance in their account.\n*   **AC4:** The customer receives a notification (e.g., email or order confirmation message) indicating the points earned for the recent purchase.\n\n**Given/When/Then Scenarios:**\n\n*   **Scenario 1: Earning Points on a Standard Purchase**\n    *   **Given** I am an enrolled loyalty program member,\n    *   **And** I have items totaling $100 (excluding tax/shipping) in my cart,\n    *   **And** the loyalty program awards 1 point per $1 spent,\n    *   **When** I successfully complete the purchase,\n    *   **Then** my loyalty point balance should increase by 100 points,\n    *   **And** my order confirmation should show points earned.\n\n*   **Scenario 2: Purchase with Excluded Items (Implicit from AC1)**\n    *   **Given** I am an enrolled loyalty program member,\n    *   **And** I have items totaling $50 (eligible) and $20 (ineligible for points) in my cart,\n    *   **And** the loyalty program awards 1 point per $1 spent on eligible items,\n    *   **When** I successfully complete the purchase,\n    *   **Then** my loyalty point balance should increase by 50 points,\n    *   **And** my order confirmation should reflect points earned for eligible items only.\n\n---\n\n### User Story 3: Redeem Points for Rewards\n\n*   **PRD Reference:** Customers should be able to redeem points for rewards.\n*   **As a** loyalty program member,\n*   **I want to** be able to browse available rewards and redeem my earned points,\n*   **So that** I can enjoy the benefits of my loyalty and choose the rewards that appeal to me.\n\n**Acceptance Criteria:**\n\n*   **AC1:** The customer can view a catalog of available rewards, clearly displaying each reward's description and the points required to redeem it.\n*   **AC2:** The customer can only select and attempt to redeem rewards for which they have sufficient points.\n*   **AC3:** Upon successful redemption, the corresponding points are immediately deducted from the customer's loyalty point balance.\n*   **AC4:** The customer receives a confirmation (e.g., on-screen, email) of the successful reward redemption.\n*   **AC5:** The redeemed reward (e.g., coupon code, discount applied) is delivered or made accessible to the customer.\n\n**Given/When/Then Scenarios:**\n\n*   **Scenario 1: Successful Reward Redemption**\n    *   **Given** I am an enrolled loyalty program member with 500 points,\n    *   **And** I am viewing the rewards catalog,\n    *   **And** there is a reward available that costs 250 points,\n    *   **When** I select the 250-point reward and confirm redemption,\n    *   **Then** my loyalty point balance should decrease to 250 points,\n    *   **And** I should receive a confirmation message for the redemption,\n    *   **And** the reward (e.g., a unique coupon code) should be provided to me.\n\n*   **Scenario 2: Insufficient Points for Redemption**\n    *   **Given** I am an enrolled loyalty program member with 100 points,\n    *   **And** I am viewing the rewards catalog,\n    *   **And** there is a reward available that costs 250 points,\n    *   **When** I attempt to select or redeem the 250-point reward,\n    *   **Then** I should receive an error message indicating insufficient points,\n    *   **And** my loyalty point balance should remain unchanged.\n\n*   **Scenario 3: Viewing Available Rewards**\n    *   **Given** I am an enrolled loyalty program member with 300 points,\n    *   **When** I navigate to the \"Redeem Rewards\" section of my account,\n    *   **Then** I should see a list of available rewards,\n    *   **And** rewards I can afford (e.g., costing 100 points, 200 points) should be clearly selectable,\n    *   **And** rewards I cannot afford (e.g., costing 500 points) should be greyed out or clearly marked as \"Not Enough Points\".",
+          "tokenUsage": {
+            "cached": 3198,
+            "total": 3198,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 1554,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0
+            }
+          },
+          "raw": {
+            "candidates": [
+              {
+                "content": {
+                  "parts": [
+                    {
+                      "text": "Here are the development-ready user stories generated from your PRD, following all specified requirements:\n\n---\n\n### User Story 1: Enroll in Loyalty Program\n\n*   **PRD Reference:** Customers should be able to enroll in a loyalty program.\n*   **As a** customer,\n*   **I want to** easily enroll in the loyalty program,\n*   **So that** I can begin earning points and accessing exclusive benefits.\n\n**Acceptance Criteria:**\n\n*   **AC1:** The customer can find a clear option (e.g., button, link) to enroll in the loyalty program on the website/app.\n*   **AC2:** Upon clicking the enrollment option, the customer is presented with a simple enrollment confirmation or form (if additional data is needed, though the PRD implies simple enrollment).\n*   **AC3:** After confirming enrollment, the customer receives an immediate on-screen confirmation message.\n*   **AC4:** The customer's account status is updated to reflect their enrollment in the loyalty program.\n*   **AC5:** The customer receives a confirmation email welcoming them to the loyalty program.\n\n**Given/When/Then Scenarios:**\n\n*   **Scenario 1: Successful Enrollment**\n    *   **Given** I am a registered customer logged into my account,\n    *   **When** I navigate to the loyalty program section and click \"Enroll Now\",\n    *   **Then** I should see a success message confirming my enrollment,\n    *   **And** my account profile should display \"Loyalty Member\" status,\n    *   **And** I should receive an email confirming my enrollment.\n\n*   **Scenario 2: Already Enrolled (Edge Case)**\n    *   **Given** I am an enrolled loyalty program member logged into my account,\n    *   **When** I navigate to the loyalty program section,\n    *   **Then** I should see my current point balance and options to view rewards,\n    *   **And** I should not be prompted to enroll again.\n\n---\n\n### User Story 2: Earn Points on Purchases\n\n*   **PRD Reference:** Customers should be able to earn points on purchases.\n*   **As a** loyalty program member,\n*   **I want to** automatically earn points when I make a purchase,\n*   **So that** my loyalty is recognized and I accumulate rewards.\n\n**Acceptance Criteria:**\n\n*   **AC1:** Points are calculated correctly based on the purchase total (excluding taxes, shipping, and any specific excluded items/categories, based on predefined program rules).\n*   **AC2:** Earned points are added to the customer's loyalty account balance upon successful order completion/payment.\n*   **AC3:** The customer can view their updated loyalty point balance in their account.\n*   **AC4:** The customer receives a notification (e.g., email or order confirmation message) indicating the points earned for the recent purchase.\n\n**Given/When/Then Scenarios:**\n\n*   **Scenario 1: Earning Points on a Standard Purchase**\n    *   **Given** I am an enrolled loyalty program member,\n    *   **And** I have items totaling $100 (excluding tax/shipping) in my cart,\n    *   **And** the loyalty program awards 1 point per $1 spent,\n    *   **When** I successfully complete the purchase,\n    *   **Then** my loyalty point balance should increase by 100 points,\n    *   **And** my order confirmation should show points earned.\n\n*   **Scenario 2: Purchase with Excluded Items (Implicit from AC1)**\n    *   **Given** I am an enrolled loyalty program member,\n    *   **And** I have items totaling $50 (eligible) and $20 (ineligible for points) in my cart,\n    *   **And** the loyalty program awards 1 point per $1 spent on eligible items,\n    *   **When** I successfully complete the purchase,\n    *   **Then** my loyalty point balance should increase by 50 points,\n    *   **And** my order confirmation should reflect points earned for eligible items only.\n\n---\n\n### User Story 3: Redeem Points for Rewards\n\n*   **PRD Reference:** Customers should be able to redeem points for rewards.\n*   **As a** loyalty program member,\n*   **I want to** be able to browse available rewards and redeem my earned points,\n*   **So that** I can enjoy the benefits of my loyalty and choose the rewards that appeal to me.\n\n**Acceptance Criteria:**\n\n*   **AC1:** The customer can view a catalog of available rewards, clearly displaying each reward's description and the points required to redeem it.\n*   **AC2:** The customer can only select and attempt to redeem rewards for which they have sufficient points.\n*   **AC3:** Upon successful redemption, the corresponding points are immediately deducted from the customer's loyalty point balance.\n*   **AC4:** The customer receives a confirmation (e.g., on-screen, email) of the successful reward redemption.\n*   **AC5:** The redeemed reward (e.g., coupon code, discount applied) is delivered or made accessible to the customer.\n\n**Given/When/Then Scenarios:**\n\n*   **Scenario 1: Successful Reward Redemption**\n    *   **Given** I am an enrolled loyalty program member with 500 points,\n    *   **And** I am viewing the rewards catalog,\n    *   **And** there is a reward available that costs 250 points,\n    *   **When** I select the 250-point reward and confirm redemption,\n    *   **Then** my loyalty point balance should decrease to 250 points,\n    *   **And** I should receive a confirmation message for the redemption,\n    *   **And** the reward (e.g., a unique coupon code) should be provided to me.\n\n*   **Scenario 2: Insufficient Points for Redemption**\n    *   **Given** I am an enrolled loyalty program member with 100 points,\n    *   **And** I am viewing the rewards catalog,\n    *   **And** there is a reward available that costs 250 points,\n    *   **When** I attempt to select or redeem the 250-point reward,\n    *   **Then** I should receive an error message indicating insufficient points,\n    *   **And** my loyalty point balance should remain unchanged.\n\n*   **Scenario 3: Viewing Available Rewards**\n    *   **Given** I am an enrolled loyalty program member with 300 points,\n    *   **When** I navigate to the \"Redeem Rewards\" section of my account,\n    *   **Then** I should see a list of available rewards,\n    *   **And** rewards I can afford (e.g., costing 100 points, 200 points) should be clearly selectable,\n    *   **And** rewards I cannot afford (e.g., costing 500 points) should be greyed out or clearly marked as \"Not Enough Points\"."
+                    }
+                  ],
+                  "role": "model"
+                },
+                "finishReason": "STOP",
+                "index": 0
+              }
+            ],
+            "usageMetadata": {
+              "promptTokenCount": 87,
+              "candidatesTokenCount": 1557,
+              "totalTokenCount": 3198,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 87
+                }
+              ],
+              "thoughtsTokenCount": 1554,
+              "serviceTier": "standard"
+            },
+            "modelVersion": "gemini-2.5-flash",
+            "responseId": "TxcxaomIGbC64-EP9L7ayAU"
+          },
+          "cached": true,
+          "metadata": {}
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "User Story Evaluation",
+          "vars": {
+            "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "As a"
+            },
+            {
+              "type": "contains",
+              "value": "Acceptance Criteria"
+            },
+            {
+              "type": "llm-rubric",
+              "provider": {
+                "provider": "groq",
+                "model": "llama-3.3-70b-versatile",
+                "config": {
+                  "basePath": ".",
+                  "apiKeyEnvar": "[REDACTED]",
+                  "apiBaseUrl": "https://api.groq.com/openai/v1"
+                }
+              },
+              "value": "Evaluate whether:\n1. User stories are derived from the PRD.\n2. Stories are clear and testable.\n3. Acceptance criteria are complete.\n4. No major requirements are missing.\n5. Stories are suitable for development teams.\n"
+            },
+            {
+              "type": "javascript",
+              "value": "return output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");\n"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 3198,
+          "total": 3198,
+          "numRequests": 0,
+          "completionDetails": {
+            "reasoning": 1554,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 1753,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 1753,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      }
+    ],
+    "stats": {
+      "successes": 4,
+      "failures": 2,
+      "errors": 0,
+      "tokenUsage": {
+        "prompt": 196,
+        "completion": 1211,
+        "cached": 7574,
+        "total": 8981,
+        "numRequests": 4,
+        "completionDetails": {
+          "reasoning": 3033,
+          "acceptedPrediction": 0,
+          "rejectedPrediction": 0,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0
+        },
+        "assertions": {
+          "total": 7121,
+          "prompt": 1715,
+          "completion": 130,
+          "cached": 5276,
+          "numRequests": 0,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          }
+        }
+      },
+      "durationMs": 6826,
+      "evaluationDurationMs": 6826
+    }
+  },
+  "config": {
+    "tags": {},
+    "prompts": [
+      {
+        "id": "prompt-v1",
+        "label": "User Story Prompt V1",
+        "raw": "Generate user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nInclude:\n- User Story\n- Acceptance Criteria\n"
+      },
+      {
+        "id": "prompt-v2",
+        "label": "User Story Prompt V2",
+        "raw": "Generate development-ready user stories from the following PRD.\n\nPRD:\n{{prd}}\n\nRequirements:\n- Follow the format \"As a..., I want..., so that...\"\n- Include Acceptance Criteria\n- Include Given/When/Then scenarios\n- Ensure stories are testable and traceable to the PRD\n"
+      }
+    ],
+    "providers": [
+      {
+        "id": "groq:llama-3.3-70b-versatile",
+        "label": "Groq Llama 3.3 70B"
+      },
+      {
+        "id": "groq:llama-3.1-8b-instant",
+        "label": "Groq Llama 3.1 8B Fast"
+      },
+      {
+        "id": "google:gemini-2.5-flash",
+        "label": "Gemini 2.5 Flash"
+      }
+    ],
+    "tests": [
+      {
+        "description": "User Story Evaluation",
+        "vars": {
+          "prd": "Customers should be able to enroll in a loyalty program,\nearn points on purchases, and redeem points for rewards.\n"
+        },
+        "assert": [
+          {
+            "type": "contains",
+            "value": "As a"
+          },
+          {
+            "type": "contains",
+            "value": "Acceptance Criteria"
+          },
+          {
+            "type": "llm-rubric",
+            "provider": "groq:llama-3.3-70b-versatile",
+            "value": "Evaluate whether:\n1. User stories are derived from the PRD.\n2. Stories are clear and testable.\n3. Acceptance criteria are complete.\n4. No major requirements are missing.\n5. Stories are suitable for development teams.\n"
+          },
+          {
+            "type": "javascript",
+            "value": "return output.includes(\"Given\") &&\n  output.includes(\"When\") &&\n  output.includes(\"Then\");\n"
+          }
+        ]
+      }
+    ],
+    "env": {},
+    "outputPath": [
+      "results.json"
+    ],
+    "extensions": [],
+    "metadata": {},
+    "evaluateOptions": {}
+  },
+  "shareableUrl": null,
+  "metadata": {
+    "promptfooVersion": "0.121.15",
+    "nodeVersion": "v24.16.0",
+    "platform": "win32",
+    "arch": "x64",
+    "exportedAt": "2026-06-16T09:31:32.268Z",
+    "evaluationCreatedAt": "2026-06-16T09:31:25.254Z"
+  },
+  "vars": [
+    "prd"
+  ],
+  "runtimeOptions": {
+    "eventSource": "cli",
+    "showProgressBar": true,
+    "repeat": 1,
+    "maxConcurrency": 1,
+    "cache": true
+  }
+}

@@ -1,0 +1,70 @@
+prompts:
+  - id: prompt-v1
+    label: User Story Prompt V1
+    raw: |
+      Generate user stories from the following PRD.
+
+      PRD:
+      {{prd}}
+
+      Include:
+      - User Story in plain text: "As a <user>, I want <goal>, so that <reason>"
+      - Acceptance Criteria as bullet list
+      - Do NOT use bold or markdown formatting
+
+  - id: prompt-v2
+    label: User Story Prompt V2
+    raw: |
+      Generate development-ready user stories from the following PRD.
+
+      PRD:
+      {{prd}}
+
+      Requirements:
+      - Follow the format "As a..., I want..., so that..."
+      - Include Acceptance Criteria
+      - Include Given/When/Then scenarios
+      - Ensure stories are testable and traceable to the PRD
+      - Do NOT use bold or markdown formatting
+
+providers:
+  - id: groq:llama-3.3-70b-versatile
+    label: Groq Llama 3.3 70B
+
+  - id: groq:llama-3.1-8b-instant
+    label: Groq Llama 3.1 8B Fast
+
+  - id: google:gemini-2.5-flash
+    label: Gemini 2.5 Flash
+
+tests:
+  - description: Loyalty Program - Weighted Score Eval
+    vars:
+      prd: |
+        Customers should be able to enroll in a loyalty program,
+        earn points on purchases, and redeem points for rewards.
+    assert:
+      - type: contains
+        value: "As a"
+
+      - type: contains
+        value: "Acceptance Criteria"
+
+      - type: python
+        value: file://evaluators/weighted_scorer.py
+
+  - description: E-Commerce Checkout - Weighted Score Eval
+    vars:
+      prd: |
+        Users should be able to add items to cart,
+        apply discount coupons, and complete checkout
+        using credit card or UPI payment.
+    assert:
+      - type: contains
+        value: "As a"
+
+      - type: contains
+        value: "Acceptance Criteria"
+
+      - type: python
+        value: file://evaluators/weighted_scorer.py

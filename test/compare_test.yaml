@@ -1,0 +1,49 @@
+- description: Loyalty Program PRD Comparison
+
+  vars:
+    prd: |
+      Build a tiered loyalty program for an ecommerce platform.
+
+      Customers can:
+      - Enroll in the loyalty program
+      - Earn points for purchases
+      - Redeem points during checkout
+      - View points balance
+      - Track tier progress
+
+      Loyalty tiers:
+      - Bronze
+      - Silver
+      - Gold
+      - Platinum
+
+  assert:
+    - type: is-json
+
+    - type: llm-rubric
+      value: |
+        Compare the generated output against the PRD.
+
+        Evaluate:
+
+        1. Requirement Coverage
+           - Are all PRD requirements covered?
+
+        2. Traceability
+           - Can stories be traced to requirements?
+
+        3. Acceptance Criteria Quality
+           - Are acceptance criteria clear and testable?
+
+        4. Validation Rules
+           - Are validation rules meaningful?
+
+        5. Governance Coverage
+           - Are audit, access control, or privacy checks included?
+
+        6. Hallucination Detection
+           - Are there features not present in the PRD?
+
+        Give a score from 0-100.
+
+        Pass only if score >= 80.

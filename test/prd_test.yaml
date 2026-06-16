@@ -1,0 +1,41 @@
+- description: Generate PRD for ecommerce loyalty program
+  vars:
+    requirement: |
+      Build a tiered loyalty program for an ecommerce platform.
+      Customers should enroll, earn points on purchases, view tier progress,
+      and redeem points at checkout. Tiers include Bronze, Silver, Gold,
+      and Platinum.
+  assert:
+    - type: is-json
+    - type: contains
+      value: prd_title
+    - type: contains
+      value: functional_requirements
+    - type: contains
+      value: non_functional_requirements
+    - type: contains
+      value: success_metrics
+    - type: contains
+      value: risks
+    - type: contains
+      value: loyalty
+    - type: contains
+      value: points
+
+- description: Generate PRD for marketplace seller onboarding
+  vars:
+    requirement: |
+      Build a marketplace seller onboarding platform.
+      Sellers should register, complete KYC verification,
+      add payout details, create product listings, and submit listings
+      for admin moderation.
+  assert:
+    - type: is-json
+    - type: contains
+      value: KYC
+    - type: contains
+      value: payout
+    - type: contains
+      value: moderation
+    - type: contains
+      value: target_users

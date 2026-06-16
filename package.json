@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "eval": "promptfoo eval -c promptfooconfig.yaml",
+    "view": "promptfoo view"
+  },
+  "dependencies": {
+    "promptfoo": "latest"
+  }
+}
